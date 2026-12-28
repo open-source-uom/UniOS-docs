@@ -43,7 +43,7 @@
 1. Κατέβασε το <a href="https://etcher.balena.io" target="_blank">balenaEtcher</a> και άνοιξέ το
 2. **Flash from file** → διάλεξε το ISO, **Select target** → διάλεξε το USB, και μετά **Flash!**
 
-### dd (Linux, για τους φίλους του τερματικού)
+### dd (Linux, για τους terminal enjoyers)
 Βρες το stick σου με `lsblk` και έλεγξε δύο φορές το όνομα, το `dd` θα γράψει με χαρά πάνω στον κεντρικό σου δίσκο αν του το ζητήσεις:
 ```sh
 sudo dd if=UniOS-2026.09.24-x86_64.iso of=/dev/sdX bs=4M status=progress oflag=sync
