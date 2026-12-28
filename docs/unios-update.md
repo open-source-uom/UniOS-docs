@@ -121,30 +121,30 @@ By default, a check is performed **at boot and then once every 6 hours**. The ch
 Once started, the systray applet appears in the systray area of your panel.  
 It is the third icon on the left in the screenshot below:
 
-![icon](/res/screenshots/tray-icon.png)
+![icon](img/tray-icon.png)
 
 
 On hover if there are new available updates, the systray icon shows a notification indicating the number of available updates. You can click on it and run UniOS-Update:
 
-![notif](/res/screenshots/updates-available.png)
+![notif](img/updates-available.png)
 
 When the systray icon is left-clicked, `unios-update` is run in a terminal window
 
-![run](/res/screenshots/update-window.png)
+![run](img/update-window.png)
 
 From there, just let `UniOS-Update` guide you through the various steps required for a complete and proper update of your system! :smile:
 
-Certain options can be enabled, disabled or modified via the `unios-update.conf` configuration file. See the [unios-update.conf(5) man page](doc/man/unios-update.conf.5.scd) for more details.
+Certain options can be enabled, disabled or modified via the `unios-update.conf` configuration file. See the [unios-update.conf(5) man page](https://github.com/open-source-uom/unios-update/blob/main/doc/man/unios-update.conf.5.scd) for more details.
 
 ## Documentation
 
 ### unios-update
 
-See `unios-update --help` and the [unios-update(1) man page](doc/man/unios-update.1.scd).
+See `unios-update --help` and the [unios-update(1) man page](https://github.com/open-source-uom/unios-update/blob/main/doc/man/unios-update.1.scd).
 
 ### unios-update configuration file
 
-See the [unios-update.conf(5) man page](doc/man/unios-update.conf.5.scd).
+See the [unios-update.conf(5) man page](https://github.com/open-source-uom/unios-update/blob/main/doc/man/unios-update.conf.5.scd).
 
 ## Tips & tricks and troubleshooting
 

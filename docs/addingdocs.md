@@ -25,3 +25,14 @@ For the app side of our project (see what I did there? upside haha), you tend to
 
 ## Docs packages/repo/ISO
 Because those three systems are indeed critical the docs don't really change because we don't change the way they work, any change in the docs of those systems will be made with the assistance of the maintainers.
+
+## Greek translation
+Every page of this site also has a Greek version, it lives right next to the English one and ends in `.el.md` (e.g. `unidesk.md` and `unidesk.el.md`). If you change a page please change the Greek one too, and if you add a new page add its Greek title under `nav_translations` in `mkdocs.yml`. A page without a translation shows up in English on the Greek site, so nothing breaks if you leave it for later.
+
+Images in `<img>` tags need one more `../` in the Greek page, since it is served from `/el/`.
+
+To preview the site with both languages run:
+```sh
+pip install -r requirements.txt
+mkdocs serve
+```
