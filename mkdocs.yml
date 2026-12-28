@@ -67,3 +67,6 @@ plugins:
             Adding docs: Προσθήκη docs
             Our build server: Ο build server μας
             UniOS-landing-page: Η ιστοσελίδα του UniOS
+
+hooks:
+  - hooks/greek_search.py
