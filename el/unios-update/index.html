@@ -1,0 +1,1208 @@
+
+<!doctype html>
+<html lang="el" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://docs.unios-project.eu/el/unios-update/">
+      
+      
+        <link rel="prev" href="../unios-desktop-settings/">
+      
+      
+        <link rel="next" href="../unios-repo/">
+      
+      
+        
+          <link rel="alternate" href="../../unios-update/" hreflang="en">
+        
+          <link rel="alternate" href="./" hreflang="el">
+        
+      
+      
+      <link rel="icon" href="../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>unios-update - UniOS Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#unios-update" class="md-skip">
+          Μετάβαση στο περιεχόμενο
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Κεφαλίδα">
+    <a href="../" title="UniOS Docs" class="md-header__button md-logo" aria-label="UniOS Docs" data-md-component="logo">
+      
+  <img src="../../img/favicon.ico" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            UniOS Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              unios-update
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="purple" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="purple" data-md-color-accent="purple"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Επιλογή γλώσσας">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../unios-update/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="el" class="md-select__link">
+              Ελληνικά
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Αναζήτηση" placeholder="Αναζήτηση" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Αναζήτηση">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Καθαρισμός" aria-label="Καθαρισμός" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Αρχικοποίηση αναζήτησης
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Πλοήγηση" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../" title="UniOS Docs" class="md-nav__button md-logo" aria-label="UniOS Docs" data-md-component="logo">
+      
+  <img src="../../img/favicon.ico" alt="logo">
+
+    </a>
+    UniOS Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Αρχική
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../install-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Εγκατάσταση του UniOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../generalworkflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Γενική ροή ανάπτυξης
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../addingdocs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Προσθήκη docs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../build.unios-project.eu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ο build server μας
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unibackpack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UniBackpack
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unidesk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UniDesk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../uninews/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UniNews
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UniOS-landing-page/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Η ιστοσελίδα του UniOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unios-desktop-settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    unios-desktop-settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    unios-update
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    unios-update
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Πίνακας περιεχομένων">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Πίνακας περιεχομένων
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#περιγραφή" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Περιγραφή
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#εγκατάσταση" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Εγκατάσταση
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Εγκατάσταση">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#από-τον-πηγαίο-κώδικα" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Από τον πηγαίο κώδικα
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#χρήση" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Χρήση
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Χρήση">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tray" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Το εικονίδιο του system tray
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#auto-checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Οι αυτόματοι έλεγχοι για ενημερώσεις
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#screenshots" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Στιγμιότυπα
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#τεκμηρίωση" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Τεκμηρίωση
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Τεκμηρίωση">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#unios-update_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        unios-update
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#αρχείο-ρυθμίσεων-του-unios-update" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Αρχείο ρυθμίσεων του unios-update
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#συμβουλές-και-αντιμετώπιση-προβλημάτων" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Συμβουλές και αντιμετώπιση προβλημάτων
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Συμβουλές και αντιμετώπιση προβλημάτων">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#check-cycle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Αλλαγή της συχνότητας ελέγχου
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#συνεισφορά" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Συνεισφορά
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#άδεια" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Άδεια
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unios-repo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    unios-repo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Πίνακας περιεχομένων">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Πίνακας περιεχομένων
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#περιγραφή" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Περιγραφή
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#εγκατάσταση" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Εγκατάσταση
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Εγκατάσταση">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#από-τον-πηγαίο-κώδικα" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Από τον πηγαίο κώδικα
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#χρήση" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Χρήση
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Χρήση">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tray" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Το εικονίδιο του system tray
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#auto-checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Οι αυτόματοι έλεγχοι για ενημερώσεις
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#screenshots" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Στιγμιότυπα
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#τεκμηρίωση" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Τεκμηρίωση
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Τεκμηρίωση">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#unios-update_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        unios-update
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#αρχείο-ρυθμίσεων-του-unios-update" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Αρχείο ρυθμίσεων του unios-update
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#συμβουλές-και-αντιμετώπιση-προβλημάτων" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Συμβουλές και αντιμετώπιση προβλημάτων
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Συμβουλές και αντιμετώπιση προβλημάτων">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#check-cycle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Αλλαγή της συχνότητας ελέγχου
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#συνεισφορά" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Συνεισφορά
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#άδεια" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Άδεια
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p align="center">
+  <img src="../../img/unios-update.png" alt="Λογότυπο unios-update" width="200">
+</p>
+
+<h1 id="unios-update">UniOS-Update</h1>
+<h2 id="περιγραφή">Περιγραφή</h2>
+<p>Ένα διαδραστικό εργαλείο για το UniOS που σε ειδοποιεί για ενημερώσεις, τις εγκαθιστά και σε βοηθάει με όσα σημαντικά πρέπει να γίνουν πριν και μετά από αυτές.
+Έχει εικονίδιο για το system tray, ώστε να ταιριάζει εύκολα με κάθε γραφικό περιβάλλον.
+Θα δεις πολλές αναφορές στο Arch Linux, γιατί το UniOS βασίζεται σε αυτό. Το εργαλείο είναι αυτό που χρησιμοποιεί το Arch Linux, με αλλαγές στην εμφάνιση για να ταιριάζει στο λειτουργικό μας.</p>
+<p>Το UniOS-Update ακολουθεί τα συνηθισμένα βήματα συντήρησης του συστήματος, όπως <a href="https://wiki.archlinux.org/title/System_maintenance">περιγράφονται στο Arch Wiki</a>.</p>
+<p>Δυνατότητες:</p>
+<ul>
+<li>Αυτόματος έλεγχος και λίστα με τις διαθέσιμες ενημερώσεις.</li>
+<li>Έλεγχος για πρόσφατα νέα του Arch Linux (και, αν υπάρχουν, επιλογή να τα δεις).</li>
+<li>Έλεγχος για ορφανά πακέτα (και, αν υπάρχουν, επιλογή να τα αφαιρέσεις).</li>
+<li>Έλεγχος για παλιά και απεγκατεστημένα πακέτα στην cache (και, αν υπάρχουν, επιλογή να τα αφαιρέσεις).</li>
+<li>Έλεγχος για αρχεία pacnew και pacsave (και, αν υπάρχουν, επιλογή να τα επεξεργαστείς).</li>
+<li>Έλεγχος για ενημέρωση του kernel που χρειάζεται επανεκκίνηση (και, αν υπάρχει, επιλογή να την κάνεις).</li>
+<li>Έλεγχος για υπηρεσίες που χρειάζονται επανεκκίνηση μετά την αναβάθμιση (και, αν υπάρχουν, επιλογή να την κάνεις).</li>
+<li>Υποστήριξη για <code>sudo</code>, <code>sudo-rs</code>, <code>doas</code> και <code>run0</code>.</li>
+<li>Πλήρες CLI.</li>
+</ul>
+<p>Προαιρετική υποστήριξη για:</p>
+<ul>
+<li>Πακέτα Flatpak (μέσω <code>flatpak</code>).</li>
+<li>Ειδοποιήσεις στην επιφάνεια εργασίας (μέσω <code>libnotify</code>).</li>
+<li>Έλεγχο της ουράς build του ALHP ή για mirrors που έχουν μείνει πίσω (μέσω <code>alhp-utils</code>).</li>
+</ul>
+<h2 id="εγκατάσταση">Εγκατάσταση</h2>
+<h3 id="από-τον-πηγαίο-κώδικα">Από τον πηγαίο κώδικα</h3>
+<p>Εγκατάστησε τις απαραίτητες εξαρτήσεις εκτέλεσης:</p>
+<pre><code class="language-bash">sudo pacman -S --needed bash systemd pacman pacman-contrib archlinux-contrib glibc libgcc curl fakeroot htmlq diffutils hicolor-icon-theme glib2 xdg-utils util-linux
+</code></pre>
+<p>Προαιρετικές εξαρτήσεις που ίσως θέλεις ή χρειαστείς:</p>
+<ul>
+<li><a href="https://archlinux.org/packages/extra/x86_64/flatpak/">flatpak</a>: Υποστήριξη πακέτων Flatpak</li>
+<li><a href="https://archlinux.org/packages/extra/x86_64/libnotify/">libnotify</a>: Ειδοποιήσεις στην επιφάνεια εργασίας για νέες ενημερώσεις (δες <a href="https://wiki.archlinux.org/title/Desktop_notifications">https://wiki.archlinux.org/title/Desktop_notifications</a>)</li>
+<li><a href="https://aur.archlinux.org/packages/alhp-utils">alhp-utils</a>: Έλεγχος της ουράς build του ALHP ή για mirrors που έχουν μείνει πίσω</li>
+<li><a href="https://archlinux.org/packages/extra/x86_64/vim/">vim</a>: Προεπιλεγμένο πρόγραμμα diff για το pacdiff</li>
+<li><a href="https://archlinux.org/packages/extra/x86_64/neovim/">neovim</a>: Προεπιλεγμένο πρόγραμμα diff για το pacdiff αν <code>EDITOR=nvim</code></li>
+<li><a href="https://archlinux.org/packages/core/x86_64/sudo/">sudo</a>: Απόκτηση δικαιωμάτων διαχειριστή</li>
+<li><a href="https://archlinux.org/packages/extra/x86_64/sudo-rs/">sudo-rs</a>: Απόκτηση δικαιωμάτων διαχειριστή</li>
+<li><a href="https://archlinux.org/packages/extra/x86_64/opendoas/">opendoas</a>: Απόκτηση δικαιωμάτων διαχειριστή</li>
+</ul>
+<p>Εγκατάστησε τις εξαρτήσεις για το build και τα tests:</p>
+<pre><code class="language-bash">sudo pacman -S --asdeps make scdoc bats cargo pkgconf
+</code></pre>
+<p>Κατέβασε το αρχείο της <a href="https://github.com/Antiz96/arch-update/releases/latest">τελευταίας σταθερής έκδοσης</a> και αποσυμπίεσέ το (εναλλακτικά, μπορείς να κάνεις clone το repository με <code>git</code>).</p>
+<p>Για να χτίσεις και να εγκαταστήσεις το <code>unios-update</code>, μπες στον φάκελο που αποσυμπίεσες ή έκανες clone και τρέξε:</p>
+<pre><code class="language-bash">make # Προαιρετικά βάλε `WITH_TRAY=false` για να μη χτιστεί το εικονίδιο του system tray
+make test
+sudo make install # Προαιρετικά βάλε `WITH_TRAY=false` για να μην εγκατασταθεί το εικονίδιο του system tray
+</code></pre>
+<p>Μόλις τελειώσει η εγκατάσταση, μπορείς προαιρετικά να καθαρίσεις τον φάκελο από τα αρχεία που δημιουργήθηκαν:</p>
+<pre><code class="language-bash">make clean
+</code></pre>
+<p>Για να απεγκαταστήσεις το <code>unios-update</code>, μπες στον ίδιο φάκελο και τρέξε:</p>
+<pre><code class="language-bash">sudo make uninstall
+</code></pre>
+<h2 id="χρήση">Χρήση</h2>
+<p>Σε υπολογιστές με γραφικό περιβάλλον, αρκεί να ξεκινήσεις <a href="#tray">το εικονίδιο του system tray</a> και να ενεργοποιήσεις <a href="#auto-checks">τους αυτόματους ελέγχους</a>.
+Για μηχανήματα χωρίς οθόνη, το <code>UniOS-Update</code> έχει πλήρες CLI.</p>
+<h3 id="tray">Το εικονίδιο του system tray</h3>
+<p>Για να ξεκινήσεις το εικονίδιο και να ανοίγει αυτόματα στην εκκίνηση, τρέξε την παρακάτω εντολή (είναι ο προτεινόμενος τρόπος για τα περισσότερα περιβάλλοντα και χρησιμοποιεί το <a href="https://wiki.archlinux.org/title/XDG_Autostart">XDG Autostart</a>):</p>
+<pre><code class="language-bash">unios-update --tray --enable
+</code></pre>
+<p>Αν το γραφικό σου περιβάλλον δεν υποστηρίζει XDG Autostart, πρόσθεσε την παρακάτω εντολή στον δικό του τρόπο αυτόματης εκκίνησης:</p>
+<p><em>Η μικρή καθυστέρηση με το <code>sleep 3</code> δεν χρειάζεται πάντα, αλλά βοηθάει να αποφύγεις τυχόν <a href="https://en.wikipedia.org/wiki/Race_condition">race conditions</a> που μπορεί να εμποδίσουν το εικονίδιο να ξεκινήσει. Γι' αυτό προτείνεται για σιγουριά (με το XDG Autostart / <code>unios-update --tray --enable</code> η καθυστέρηση υπάρχει ήδη).</em></p>
+<pre><code class="language-bash">sleep 3 &amp;&amp; unios-update --tray
+</code></pre>
+<p>Το εικονίδιο αλλάζει ανάλογα με την κατάσταση του συστήματός σου (ενημερωμένο ή με διαθέσιμες ενημερώσεις). Όταν το πατήσεις, ανοίγει το <code>unios-update</code> σε παράθυρο τερματικού μέσω του αρχείου <a href="https://github.com/Antiz96/arch-update/blob/main/res/desktop/arch-update.desktop">unios-update.desktop</a>.
+Το μενού του δείχνει περισσότερες πληροφορίες (τη λίστα με τις ενημερώσεις που εκκρεμούν, την ώρα του τελευταίου και του επόμενου ελέγχου κ.ά.) και σου επιτρέπει να κάνεις συγκεκριμένες ενέργειες (να τρέξεις το UniOS-Update, να ελέγξεις για ενημερώσεις κ.ά.). Δες τα <a href="#screenshots">στιγμιότυπα</a> για περισσότερα.</p>
+<p><strong>Σημειώσεις:</strong></p>
+<ul>
+<li>Το GNOME Shell δεν υποστηρίζει από μόνο του εικονίδια στο system tray. Αν έχεις GNOME, εγκατάστησε την επέκταση <a href="https://extensions.gnome.org/extension/615/appindicator-support/">"AppIndicator and KStatusNotifierItem Support"</a> για να δουλέψει.</li>
+</ul>
+<h3 id="auto-checks">Οι αυτόματοι έλεγχοι για ενημερώσεις</h3>
+<p>Για να ενεργοποιήσεις τους αυτόματους, περιοδικούς ελέγχους για ενημερώσεις, τρέξε:</p>
+<pre><code class="language-bash">unios-update --check --enable
+</code></pre>
+<p>Από προεπιλογή γίνεται έλεγχος <strong>στην εκκίνηση και μετά μία φορά κάθε 6 ώρες</strong>. Μπορείς να το αλλάξεις, δες <a href="#check-cycle">αυτή την ενότητα</a>.</p>
+<h3 id="screenshots">Στιγμιότυπα</h3>
+<p>Μόλις ξεκινήσει, το εικονίδιο εμφανίζεται στο system tray του panel σου.
+Στην παρακάτω εικόνα είναι το τρίτο από αριστερά:</p>
+<p><img alt="Το εικονίδιο στο system tray" src="../../img/tray-icon.png" /></p>
+<p>Αν υπάρχουν νέες ενημερώσεις, περνώντας το ποντίκι πάνω από το εικονίδιο βλέπεις πόσες είναι. Μπορείς να το πατήσεις και να τρέξεις το UniOS-Update:</p>
+<p><img alt="Ειδοποίηση για διαθέσιμες ενημερώσεις" src="../../img/updates-available.png" /></p>
+<p>Με αριστερό κλικ στο εικονίδιο, το <code>unios-update</code> τρέχει σε παράθυρο τερματικού:</p>
+<p><img alt="Το unios-update στο τερματικό" src="../../img/update-window.png" /></p>
+<p>Από εκεί, άσε το <code>UniOS-Update</code> να σε οδηγήσει στα βήματα που χρειάζονται για μια πλήρη και σωστή ενημέρωση του συστήματός σου!</p>
+<p>Ορισμένες επιλογές ενεργοποιούνται, απενεργοποιούνται ή αλλάζουν από το αρχείο ρυθμίσεων <code>unios-update.conf</code>. Δες τη <a href="https://github.com/open-source-uom/unios-update/blob/main/doc/man/unios-update.conf.5.scd">σελίδα man του unios-update.conf(5)</a> για λεπτομέρειες.</p>
+<h2 id="τεκμηρίωση">Τεκμηρίωση</h2>
+<h3 id="unios-update_1">unios-update</h3>
+<p>Δες το <code>unios-update --help</code> και τη <a href="https://github.com/open-source-uom/unios-update/blob/main/doc/man/unios-update.1.scd">σελίδα man του unios-update(1)</a>.</p>
+<h3 id="αρχείο-ρυθμίσεων-του-unios-update">Αρχείο ρυθμίσεων του unios-update</h3>
+<p>Δες τη <a href="https://github.com/open-source-uom/unios-update/blob/main/doc/man/unios-update.conf.5.scd">σελίδα man του unios-update.conf(5)</a>.</p>
+<h2 id="συμβουλές-και-αντιμετώπιση-προβλημάτων">Συμβουλές και αντιμετώπιση προβλημάτων</h2>
+<h3 id="check-cycle">Αλλαγή της συχνότητας ελέγχου</h3>
+<p>Αν ενεργοποίησες <a href="#auto-checks">τους αυτόματους ελέγχους</a>, γίνεται αυτόματα έλεγχος για ενημερώσεις στην εκκίνηση και μετά μία φορά κάθε 6 ώρες.</p>
+<p>Για να αλλάξεις τη συχνότητα, τρέξε <code>systemctl --user edit --full unios-update.timer</code> και βάλε ό,τι θέλεις στην τιμή <code>OnUnitActiveSec</code>.
+Για παράδειγμα, αν θέλεις το <code>UniOS-Update</code> να ελέγχει κάθε 4 ώρες:</p>
+<pre><code class="language-text">[...]
+[Timer]
+OnStartupSec=15
+OnUnitActiveSec=4h
+[...]
+</code></pre>
+<p>Οι μονάδες χρόνου είναι <code>s</code> για δευτερόλεπτα, <code>m</code> για λεπτά, <code>h</code> για ώρες, <code>d</code> για μέρες...
+Δες <a href="https://www.freedesktop.org/software/systemd/man/latest/systemd.time.html#Parsing%20Time%20Spans">https://www.freedesktop.org/software/systemd/man/latest/systemd.time.html#Parsing%20Time%20Spans</a> για λεπτομέρειες.</p>
+<p>Αν θέλεις το <code>UniOS-Update</code> να ελέγχει μόνο μία φορά, στην εκκίνηση, σβήσε εντελώς τη γραμμή <code>OnUnitActiveSec</code>.</p>
+<h2 id="συνεισφορά">Συνεισφορά</h2>
+<p>Μπορείς να συνεισφέρεις <a href="https://github.com/open-source-uom/unios-update">εδώ</a>. Προτείνουμε να ακολουθήσεις τις <a href="https://github.com/Antiz96/arch-update/blob/main/CONTRIBUTING.md">οδηγίες συνεισφοράς</a> του Arch Linux.</p>
+<h2 id="άδεια">Άδεια</h2>
+<p>Το UniOS-Update διανέμεται με την <a href="https://github.com/Antiz96/arch-update/blob/main/LICENSE">άδεια GPL-3.0</a> (ή οποιαδήποτε νεότερη έκδοσή της).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0391\u03bd\u03c4\u03b9\u03b3\u03c1\u03ac\u03c6\u03b7\u03ba\u03b5 \u03c3\u03c4\u03bf \u03c0\u03c1\u03cc\u03c7\u03b5\u03b9\u03c1\u03bf", "clipboard.copy": "\u0391\u03bd\u03c4\u03b9\u03b3\u03c1\u03b1\u03c6\u03ae \u03c3\u03c4\u03bf \u03c0\u03c1\u03cc\u03c7\u03b5\u03b9\u03c1\u03bf", "search.result.more.one": "1 \u03b1\u03ba\u03cc\u03bc\u03b1 \u03c3\u03b5 \u03b1\u03c5\u03c4\u03ae\u03bd \u03c4\u03b7 \u03c3\u03b5\u03bb\u03af\u03b4\u03b1", "search.result.more.other": "# \u03b1\u03ba\u03cc\u03bc\u03b1 \u03c3\u03b5 \u03b1\u03c5\u03c4\u03ae\u03bd \u03c4\u03b7 \u03c3\u03b5\u03bb\u03af\u03b4\u03b1", "search.result.none": "\u03b4\u03b5\u03bd \u03b2\u03c1\u03ae\u03ba\u03b5 \u03ba\u03ac\u03c0\u03bf\u03b9\u03bf \u03ad\u03b3\u03b3\u03c1\u03b1\u03c6\u03bf", "search.result.one": "1 \u03ad\u03b3\u03b3\u03c1\u03b1\u03c6\u03bf \u03c0\u03bf\u03c5 \u03c4\u03b1\u03b9\u03c1\u03b9\u03ac\u03b6\u03b5\u03b9", "search.result.other": "# \u03ad\u03b3\u03b3\u03c1\u03b1\u03c6\u03b1 \u03c0\u03bf\u03c5 \u03c4\u03b1\u03b9\u03c1\u03b9\u03ac\u03b6\u03bf\u03c5\u03bd", "search.result.placeholder": "\u03a0\u03bb\u03b7\u03ba\u03c4\u03c1\u03bf\u03bb\u03bf\u03b3\u03ae\u03c3\u03c4\u03b5 \u03b3\u03b9\u03b1 \u03bd\u03b1 \u03b1\u03c1\u03c7\u03af\u03c3\u03b5\u03b9 \u03b7 \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7", "search.result.term.missing": "\u039b\u03b5\u03af\u03c0\u03b5\u03b9", "select.version": "\u0395\u03c0\u03b9\u03bb\u03bf\u03b3\u03ae \u03ad\u03ba\u03b4\u03bf\u03c3\u03b7\u03c2"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

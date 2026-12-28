@@ -1,0 +1,1749 @@
+
+<!doctype html>
+<html lang="el" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://docs.unios-project.eu/el/uninews/">
+      
+      
+        <link rel="prev" href="../unidesk/">
+      
+      
+        <link rel="next" href="../UniOS-landing-page/">
+      
+      
+        
+          <link rel="alternate" href="../../uninews/" hreflang="en">
+        
+          <link rel="alternate" href="./" hreflang="el">
+        
+      
+      
+      <link rel="icon" href="../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>UniNews - UniOS Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#uninews" class="md-skip">
+          Μετάβαση στο περιεχόμενο
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Κεφαλίδα">
+    <a href="../" title="UniOS Docs" class="md-header__button md-logo" aria-label="UniOS Docs" data-md-component="logo">
+      
+  <img src="../../img/favicon.ico" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            UniOS Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              UniNews
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="purple" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="purple" data-md-color-accent="purple"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Επιλογή γλώσσας">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../uninews/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="el" class="md-select__link">
+              Ελληνικά
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Αναζήτηση" placeholder="Αναζήτηση" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Αναζήτηση">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Καθαρισμός" aria-label="Καθαρισμός" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Αρχικοποίηση αναζήτησης
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Πλοήγηση" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../" title="UniOS Docs" class="md-nav__button md-logo" aria-label="UniOS Docs" data-md-component="logo">
+      
+  <img src="../../img/favicon.ico" alt="logo">
+
+    </a>
+    UniOS Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Αρχική
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../install-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Εγκατάσταση του UniOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../generalworkflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Γενική ροή ανάπτυξης
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../addingdocs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Προσθήκη docs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../build.unios-project.eu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ο build server μας
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unibackpack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UniBackpack
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unidesk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UniDesk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UniNews
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UniNews
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Πίνακας περιεχομένων">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Πίνακας περιεχομένων
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-εισαγωγή" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Εισαγωγή
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Εισαγωγή">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#εγκατάσταση-στο-unios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Εγκατάσταση στο UniOS
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-στόχοι" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Στόχοι
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-αρχιτεκτονική-συστήματος" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Αρχιτεκτονική συστήματος
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Αρχιτεκτονική συστήματος">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#περιβάλλον-χρήστη" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Περιβάλλον χρήστη
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#συλλογή-δεδομένων" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Συλλογή δεδομένων
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#πλαίσιο-για-scrapers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Πλαίσιο για scrapers
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#αποθήκευση" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Αποθήκευση
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ειδοποιήσεις" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ειδοποιήσεις
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-μοντέλο-δεδομένων-άρθρου" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Μοντέλο δεδομένων άρθρου
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-υποστήριξη-rss" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Υποστήριξη RSS
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-πώς-γράφεται-ένας-scraper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Πώς γράφεται ένας scraper
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-πανεπιστήμιο-μακεδονίας" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Πανεπιστήμιο Μακεδονίας
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-τοπική-αποθήκευση" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Τοπική αποθήκευση
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Τοπική αποθήκευση">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#βάση-δεδομένων-sqlite" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Βάση δεδομένων SQLite
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#αρχείο-ρυθμίσεων" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Αρχείο ρυθμίσεων
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-αναζήτηση-και-φιλτράρισμα" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Αναζήτηση και φιλτράρισμα
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Αναζήτηση και φιλτράρισμα">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#γενική-αναζήτηση" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Γενική αναζήτηση
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#φιλτράρισμα-ανά-πηγή" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Φιλτράρισμα ανά πηγή
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-ρυθμίσεις-ειδοποιήσεων" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Ρυθμίσεις ειδοποιήσεων
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-η-εφαρμογή-στην-οθόνη" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Η εφαρμογή στην οθόνη
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Η εφαρμογή στην οθόνη">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#πάνω-μπάρα" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Πάνω μπάρα
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#πλαϊνή-μπάρα" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Πλαϊνή μπάρα
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#προβολή-άρθρου" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Προβολή άρθρου
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#παράθυρο-ρυθμίσεων" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Παράθυρο ρυθμίσεων
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-επεκτασιμότητα" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Επεκτασιμότητα
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. Επεκτασιμότητα">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#μέσω-rss-feed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Μέσω RSS feed
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#μέσω-scraper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Μέσω scraper
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-μελλοντικά-σχέδια" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Μελλοντικά σχέδια
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-άδεια" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Άδεια
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contributors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contributors
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UniOS-landing-page/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Η ιστοσελίδα του UniOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unios-desktop-settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    unios-desktop-settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unios-update/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    unios-update
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unios-repo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    unios-repo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Πίνακας περιεχομένων">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Πίνακας περιεχομένων
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-εισαγωγή" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Εισαγωγή
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Εισαγωγή">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#εγκατάσταση-στο-unios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Εγκατάσταση στο UniOS
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-στόχοι" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Στόχοι
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-αρχιτεκτονική-συστήματος" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Αρχιτεκτονική συστήματος
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Αρχιτεκτονική συστήματος">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#περιβάλλον-χρήστη" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Περιβάλλον χρήστη
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#συλλογή-δεδομένων" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Συλλογή δεδομένων
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#πλαίσιο-για-scrapers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Πλαίσιο για scrapers
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#αποθήκευση" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Αποθήκευση
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ειδοποιήσεις" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ειδοποιήσεις
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-μοντέλο-δεδομένων-άρθρου" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Μοντέλο δεδομένων άρθρου
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-υποστήριξη-rss" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Υποστήριξη RSS
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-πώς-γράφεται-ένας-scraper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Πώς γράφεται ένας scraper
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-πανεπιστήμιο-μακεδονίας" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Πανεπιστήμιο Μακεδονίας
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-τοπική-αποθήκευση" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Τοπική αποθήκευση
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Τοπική αποθήκευση">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#βάση-δεδομένων-sqlite" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Βάση δεδομένων SQLite
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#αρχείο-ρυθμίσεων" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Αρχείο ρυθμίσεων
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-αναζήτηση-και-φιλτράρισμα" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Αναζήτηση και φιλτράρισμα
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Αναζήτηση και φιλτράρισμα">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#γενική-αναζήτηση" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Γενική αναζήτηση
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#φιλτράρισμα-ανά-πηγή" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Φιλτράρισμα ανά πηγή
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-ρυθμίσεις-ειδοποιήσεων" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Ρυθμίσεις ειδοποιήσεων
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-η-εφαρμογή-στην-οθόνη" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Η εφαρμογή στην οθόνη
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Η εφαρμογή στην οθόνη">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#πάνω-μπάρα" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Πάνω μπάρα
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#πλαϊνή-μπάρα" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Πλαϊνή μπάρα
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#προβολή-άρθρου" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Προβολή άρθρου
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#παράθυρο-ρυθμίσεων" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Παράθυρο ρυθμίσεων
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-επεκτασιμότητα" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Επεκτασιμότητα
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. Επεκτασιμότητα">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#μέσω-rss-feed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Μέσω RSS feed
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#μέσω-scraper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Μέσω scraper
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-μελλοντικά-σχέδια" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Μελλοντικά σχέδια
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-άδεια" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Άδεια
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contributors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contributors
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p align="center">
+  <img src="../../img/uni-news.png" alt="Λογότυπο UniNews" width="200">
+</p>
+
+<h1 id="uninews">UniNews</h1>
+<h2 id="1-εισαγωγή">1. Εισαγωγή</h2>
+<p>Το UniNews είναι μια εφαρμογή για τον υπολογιστή που συγκεντρώνει νέα, ανακοινώσεις και ενημερώσεις από πανεπιστήμια σε ένα μέρος.</p>
+<p>Οι πληροφορίες των πανεπιστημίων είναι συχνά σκορπισμένες σε πολλές πηγές: RSS feeds, ιστοσελίδες τμημάτων, ανακοινώσεις καθηγητών και κεντρικές σελίδες νέων. Έτσι φοιτητές, ερευνητές και προσωπικό πρέπει να ψάχνουν κάθε τόσο σε αρκετές ιστοσελίδες για να μένουν ενημερωμένοι.</p>
+<p>Το UniNews λύνει αυτό το πρόβλημα μαζεύοντας περιεχόμενο από πολλές πηγές και δείχνοντάς το μέσα από μία εφαρμογή.</p>
+<p>Είναι γραμμένο σε Python με PyQt6 και έχει αρθρωτή αρχιτεκτονική που υποστηρίζει τόσο RSS feeds όσο και ειδικούς scrapers για ιστοσελίδες.</p>
+<h3 id="εγκατάσταση-στο-unios">Εγκατάσταση στο UniOS</h3>
+<p>Το UniNews υπάρχει στο <code>unios-repo</code> ως πακέτο <code>uninews</code>:</p>
+<pre><code class="language-bash">sudo pacman -S uninews
+</code></pre>
+<hr />
+<h2 id="2-στόχοι">2. Στόχοι</h2>
+<p>Οι βασικοί στόχοι του UniNews είναι:</p>
+<ul>
+<li>Να συγκεντρώνει τα νέα των πανεπιστημίων σε ένα μέρος.</li>
+<li>Να μειώνει τον κόπο του να παρακολουθείς πολλές ιστοσελίδες.</li>
+<li>Να προσφέρει ένα καθαρό και σύγχρονο περιβάλλον.</li>
+<li>Να επεκτείνεται με scrapers που γράφει η κοινότητα.</li>
+<li>Να δίνει πρόσβαση χωρίς σύνδεση στα άρθρα που έχουν ήδη κατέβει.</li>
+<li>Να στέλνει ειδοποιήσεις για νέο περιεχόμενο, με δυνατότητα ρύθμισης.</li>
+</ul>
+<hr />
+<h2 id="3-αρχιτεκτονική-συστήματος">3. Αρχιτεκτονική συστήματος</h2>
+<p>Το σύστημα αποτελείται από πέντε βασικά μέρη:</p>
+<h3 id="περιβάλλον-χρήστη">Περιβάλλον χρήστη</h3>
+<p>Είναι υπεύθυνο για:</p>
+<ul>
+<li>Την εμφάνιση των άρθρων</li>
+<li>Την αναζήτηση άρθρων</li>
+<li>Το φιλτράρισμα του περιεχομένου</li>
+<li>Τη διαχείριση των ρυθμίσεων</li>
+<li>Την εμφάνιση των ειδοποιήσεων</li>
+</ul>
+<p>Υλοποιείται με:</p>
+<ul>
+<li>PyQt6</li>
+</ul>
+<h3 id="συλλογή-δεδομένων">Συλλογή δεδομένων</h3>
+<p>Μαζεύει τα νέα από εξωτερικές πηγές.</p>
+<p>Υποστηρίζει:</p>
+<ul>
+<li>RSS feeds</li>
+<li>Ειδικούς HTML scrapers</li>
+</ul>
+<p>Υλοποιείται με:</p>
+<ul>
+<li>feedparser</li>
+<li>requests</li>
+<li>BeautifulSoup</li>
+</ul>
+<h3 id="πλαίσιο-για-scrapers">Πλαίσιο για scrapers</h3>
+<p>Δίνει έναν ενιαίο τρόπο για την προσθήκη νέων πηγών.</p>
+<p>Κάθε scraper κληρονομεί από μια κοινή βασική κλάση και επιστρέφει άρθρα στην ίδια μορφή.</p>
+<h3 id="αποθήκευση">Αποθήκευση</h3>
+<p>Είναι υπεύθυνη για:</p>
+<ul>
+<li>Την αποθήκευση των άρθρων</li>
+<li>Την αποθήκευση των ρυθμίσεων</li>
+<li>Την αποφυγή διπλών εγγραφών</li>
+</ul>
+<p>Υλοποιείται με:</p>
+<ul>
+<li>SQLite</li>
+</ul>
+<h3 id="ειδοποιήσεις">Ειδοποιήσεις</h3>
+<p>Στέλνει ειδοποιήσεις στην επιφάνεια εργασίας κάθε φορά που βρίσκονται νέα άρθρα.</p>
+<p>Υλοποιείται με:</p>
+<ul>
+<li>Plyer</li>
+</ul>
+<hr />
+<h2 id="4-μοντέλο-δεδομένων-άρθρου">4. Μοντέλο δεδομένων άρθρου</h2>
+<p>Όλες οι πηγές μετατρέπονται σε μια κοινή δομή.</p>
+<pre><code class="language-python">{
+    &quot;university&quot;: str,
+    &quot;source&quot;: str,
+    &quot;title&quot;: str,
+    &quot;summary&quot;: str,
+    &quot;link&quot;: str,
+    &quot;published&quot;: str,
+    &quot;fetched_at&quot;: str,
+    &quot;image_url&quot;: str
+}
+</code></pre>
+<p>Έτσι η εφαρμογή χειρίζεται τα RSS feeds και τους HTML scrapers με τον ίδιο ακριβώς τρόπο.</p>
+<hr />
+<h2 id="5-υποστήριξη-rss">5. Υποστήριξη RSS</h2>
+<p>Τα RSS feeds ορίζονται στο:</p>
+<pre><code class="language-text">data/feeds.json
+</code></pre>
+<p>Παράδειγμα:</p>
+<pre><code class="language-json">{
+  &quot;name&quot;: &quot;MIT News&quot;,
+  &quot;type&quot;: &quot;rss&quot;,
+  &quot;url&quot;: &quot;https://news.mit.edu/rss/feed&quot;
+}
+</code></pre>
+<p>Η υπηρεσία RSS παίρνει τις εγγραφές και τις μετατρέπει στην εσωτερική μορφή άρθρου.</p>
+<hr />
+<h2 id="6-πώς-γράφεται-ένας-scraper">6. Πώς γράφεται ένας scraper</h2>
+<p>Οι scrapers βρίσκονται στον φάκελο:</p>
+<pre><code class="language-text">scrapers/
+</code></pre>
+<p>Κάθε scraper επεκτείνει την αφηρημένη κλάση BaseScraper.</p>
+<p>Παράδειγμα:</p>
+<pre><code class="language-python">class ExampleScraper(BaseScraper):
+
+    def scrape(self):
+        return []
+</code></pre>
+<p>Οι scrapers δηλώνονται στο:</p>
+<pre><code class="language-python">SCRAPER_REGISTRY
+</code></pre>
+<p>Με αυτόν τον σχεδιασμό οι contributors μπορούν να προσθέτουν νέα πανεπιστήμια χωρίς να αλλάζουν το υπόλοιπο σύστημα.</p>
+<hr />
+<h2 id="7-πανεπιστήμιο-μακεδονίας">7. Πανεπιστήμιο Μακεδονίας</h2>
+<p>Ο πρώτος scraper γράφτηκε για το Πανεπιστήμιο Μακεδονίας.</p>
+<p>Οι πηγές που υποστηρίζονται περιλαμβάνουν:</p>
+<ul>
+<li>Τα κεντρικά νέα του πανεπιστημίου</li>
+<li>Τις ανακοινώσεις των τμημάτων</li>
+<li>Τις σελίδες νέων των σχολών</li>
+</ul>
+<p>Ο scraper υποστηρίζει πολλές υποσελίδες και κατηγοριοποιεί τα άρθρα ανά πηγή.</p>
+<p>Παραδείγματα:</p>
+<ul>
+<li>UoM Main News</li>
+<li>UoM Applied Informatics</li>
+<li>UoM Economics</li>
+<li>UoM Business Administration</li>
+</ul>
+<p>Χάρη σε αυτή την κατηγοριοποίηση μπορείς να φιλτράρεις κατευθείαν από την εφαρμογή.</p>
+<hr />
+<h2 id="8-τοπική-αποθήκευση">8. Τοπική αποθήκευση</h2>
+<p>Το UniNews αποθηκεύει τα δεδομένα του τοπικά στον φάκελο:</p>
+<pre><code class="language-text">local_data/
+</code></pre>
+<p>Εκεί θα βρεις:</p>
+<h3 id="βάση-δεδομένων-sqlite">Βάση δεδομένων SQLite</h3>
+<p>Αποθηκεύει:</p>
+<ul>
+<li>Άρθρα</li>
+<li>Πηγές</li>
+<li>Μεταδεδομένα</li>
+</ul>
+<h3 id="αρχείο-ρυθμίσεων">Αρχείο ρυθμίσεων</h3>
+<p>Αποθηκεύει:</p>
+<ul>
+<li>Το θέμα εμφάνισης</li>
+<li>Κάθε πότε γίνεται ανανέωση</li>
+<li>Τις προτιμήσεις ειδοποιήσεων</li>
+<li>Τα όρια της cache</li>
+</ul>
+<hr />
+<h2 id="9-αναζήτηση-και-φιλτράρισμα">9. Αναζήτηση και φιλτράρισμα</h2>
+<p>Η εφαρμογή προσφέρει:</p>
+<h3 id="γενική-αναζήτηση">Γενική αναζήτηση</h3>
+<p>Μπορείς να ψάξεις σε:</p>
+<ul>
+<li>Τίτλους άρθρων</li>
+<li>Περιλήψεις άρθρων</li>
+<li>Ονόματα πηγών</li>
+</ul>
+<h3 id="φιλτράρισμα-ανά-πηγή">Φιλτράρισμα ανά πηγή</h3>
+<p>Μπορείς να φιλτράρεις το περιεχόμενο ανά:</p>
+<ul>
+<li>Πανεπιστήμιο</li>
+<li>Τμήμα</li>
+<li>Συγκεκριμένη πηγή</li>
+</ul>
+<p>Τα φίλτρα βρίσκονται στην πλαϊνή μπάρα.</p>
+<hr />
+<h2 id="10-ρυθμίσεις-ειδοποιήσεων">10. Ρυθμίσεις ειδοποιήσεων</h2>
+<p>Το σύστημα ειδοποιήσεων υποστηρίζει:</p>
+<ul>
+<li>Ειδοποιήσεις στην επιφάνεια εργασίας</li>
+<li>Φιλτράρισμα με λέξεις-κλειδιά</li>
+<li>Προαιρετική ανανέωση στην εκκίνηση</li>
+<li>Περιοδική αυτόματη ανανέωση</li>
+</ul>
+<p>Μπορείς να ορίσεις λέξεις-κλειδιά και να παίρνεις ειδοποίηση όταν εμφανίζονται σε κάποιο άρθρο.</p>
+<hr />
+<h2 id="11-η-εφαρμογή-στην-οθόνη">11. Η εφαρμογή στην οθόνη</h2>
+<p>Η εμφάνιση της εφαρμογής βασίζεται σε κάρτες.</p>
+<p>Τα βασικά της στοιχεία είναι:</p>
+<h3 id="πάνω-μπάρα">Πάνω μπάρα</h3>
+<p>Δείχνει:</p>
+<ul>
+<li>Τον τίτλο της εφαρμογής</li>
+<li>Τα κουμπιά ανανέωσης</li>
+</ul>
+<h3 id="πλαϊνή-μπάρα">Πλαϊνή μπάρα</h3>
+<p>Προσφέρει:</p>
+<ul>
+<li>Φιλτράρισμα ανά πανεπιστήμιο</li>
+<li>Φιλτράρισμα ανά τμήμα</li>
+<li>Αναζήτηση</li>
+</ul>
+<h3 id="προβολή-άρθρου">Προβολή άρθρου</h3>
+<p>Δείχνει:</p>
+<ul>
+<li>Την εικόνα του άρθρου</li>
+<li>Τον τίτλο</li>
+<li>Την πηγή</li>
+<li>Την ημερομηνία δημοσίευσης</li>
+<li>Την περίληψη</li>
+</ul>
+<h3 id="παράθυρο-ρυθμίσεων">Παράθυρο ρυθμίσεων</h3>
+<p>Από εδώ ρυθμίζεις:</p>
+<ul>
+<li>Το θέμα</li>
+<li>Κάθε πότε γίνεται ανανέωση</li>
+<li>Τις ειδοποιήσεις</li>
+<li>Την cache</li>
+</ul>
+<hr />
+<h2 id="12-επεκτασιμότητα">12. Επεκτασιμότητα</h2>
+<p>Το UniNews σχεδιάστηκε από την αρχή για να επεκτείνεται εύκολα.</p>
+<p>Ένα νέο πανεπιστήμιο μπορεί να προστεθεί με δύο τρόπους:</p>
+<h3 id="μέσω-rss-feed">Μέσω RSS feed</h3>
+<p>Με μια νέα εγγραφή στο:</p>
+<pre><code class="language-text">feeds.json
+</code></pre>
+<h3 id="μέσω-scraper">Μέσω scraper</h3>
+<p>Υλοποιώντας την:</p>
+<pre><code class="language-python">BaseScraper
+</code></pre>
+<p>και δηλώνοντάς τον στο:</p>
+<pre><code class="language-python">SCRAPER_REGISTRY
+</code></pre>
+<p>Δεν χρειάζεται καμία αλλαγή στο περιβάλλον χρήστη ή στη βάση δεδομένων.</p>
+<hr />
+<h2 id="13-μελλοντικά-σχέδια">13. Μελλοντικά σχέδια</h2>
+<p>Στα σχέδιά μας είναι:</p>
+<ul>
+<li>Περισσότερα πανεπιστήμια</li>
+<li>Καλύτερη αποθήκευση εικόνων στην cache</li>
+<li>Σελιδοποίηση</li>
+<li>Φόρτωση scrapers ως plugins</li>
+<li>Εισαγωγή/εξαγωγή feeds σε OPML</li>
+<li>Σελιδοδείκτες για άρθρα</li>
+<li>Αυτόματος έλεγχος για ενημερώσεις</li>
+<li>Διανομή ως εγγενές πακέτο Linux</li>
+<li>Προγράμματα εγκατάστασης για όλες τις πλατφόρμες</li>
+</ul>
+<hr />
+<h2 id="14-άδεια">14. Άδεια</h2>
+<p>Το UniNews διανέμεται με την άδεια GNU General Public License v3.0 (GPL-3.0).</p>
+<p>Είναι project ανοιχτού κώδικα και οι συνεισφορές από την κοινότητα είναι ευπρόσδεκτες.</p>
+<h2 id="contributors">Contributors</h2>
+<p><a href="https://github.com/open-source-uom/UniNews/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=open-source-uom/UniNews" />
+</a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0391\u03bd\u03c4\u03b9\u03b3\u03c1\u03ac\u03c6\u03b7\u03ba\u03b5 \u03c3\u03c4\u03bf \u03c0\u03c1\u03cc\u03c7\u03b5\u03b9\u03c1\u03bf", "clipboard.copy": "\u0391\u03bd\u03c4\u03b9\u03b3\u03c1\u03b1\u03c6\u03ae \u03c3\u03c4\u03bf \u03c0\u03c1\u03cc\u03c7\u03b5\u03b9\u03c1\u03bf", "search.result.more.one": "1 \u03b1\u03ba\u03cc\u03bc\u03b1 \u03c3\u03b5 \u03b1\u03c5\u03c4\u03ae\u03bd \u03c4\u03b7 \u03c3\u03b5\u03bb\u03af\u03b4\u03b1", "search.result.more.other": "# \u03b1\u03ba\u03cc\u03bc\u03b1 \u03c3\u03b5 \u03b1\u03c5\u03c4\u03ae\u03bd \u03c4\u03b7 \u03c3\u03b5\u03bb\u03af\u03b4\u03b1", "search.result.none": "\u03b4\u03b5\u03bd \u03b2\u03c1\u03ae\u03ba\u03b5 \u03ba\u03ac\u03c0\u03bf\u03b9\u03bf \u03ad\u03b3\u03b3\u03c1\u03b1\u03c6\u03bf", "search.result.one": "1 \u03ad\u03b3\u03b3\u03c1\u03b1\u03c6\u03bf \u03c0\u03bf\u03c5 \u03c4\u03b1\u03b9\u03c1\u03b9\u03ac\u03b6\u03b5\u03b9", "search.result.other": "# \u03ad\u03b3\u03b3\u03c1\u03b1\u03c6\u03b1 \u03c0\u03bf\u03c5 \u03c4\u03b1\u03b9\u03c1\u03b9\u03ac\u03b6\u03bf\u03c5\u03bd", "search.result.placeholder": "\u03a0\u03bb\u03b7\u03ba\u03c4\u03c1\u03bf\u03bb\u03bf\u03b3\u03ae\u03c3\u03c4\u03b5 \u03b3\u03b9\u03b1 \u03bd\u03b1 \u03b1\u03c1\u03c7\u03af\u03c3\u03b5\u03b9 \u03b7 \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7", "search.result.term.missing": "\u039b\u03b5\u03af\u03c0\u03b5\u03b9", "select.version": "\u0395\u03c0\u03b9\u03bb\u03bf\u03b3\u03ae \u03ad\u03ba\u03b4\u03bf\u03c3\u03b7\u03c2"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

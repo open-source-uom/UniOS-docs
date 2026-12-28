@@ -1,0 +1,1200 @@
+
+<!doctype html>
+<html lang="el" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://docs.unios-project.eu/el/install-guide/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../generalworkflow/">
+      
+      
+        
+          <link rel="alternate" href="../../install-guide/" hreflang="en">
+        
+          <link rel="alternate" href="./" hreflang="el">
+        
+      
+      
+      <link rel="icon" href="../../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Εγκατάσταση του UniOS - UniOS Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#εγκατάσταση-του-unios" class="md-skip">
+          Μετάβαση στο περιεχόμενο
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Κεφαλίδα">
+    <a href="../" title="UniOS Docs" class="md-header__button md-logo" aria-label="UniOS Docs" data-md-component="logo">
+      
+  <img src="../../img/favicon.ico" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            UniOS Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Εγκατάσταση του UniOS
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="purple" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="purple" data-md-color-accent="purple"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Επιλογή γλώσσας">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../install-guide/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="el" class="md-select__link">
+              Ελληνικά
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Αναζήτηση" placeholder="Αναζήτηση" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Αναζήτηση">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Καθαρισμός" aria-label="Καθαρισμός" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Αρχικοποίηση αναζήτησης
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Πλοήγηση" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../" title="UniOS Docs" class="md-nav__button md-logo" aria-label="UniOS Docs" data-md-component="logo">
+      
+  <img src="../../img/favicon.ico" alt="logo">
+
+    </a>
+    UniOS Docs
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Αρχική
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Εγκατάσταση του UniOS
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Εγκατάσταση του UniOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Πίνακας περιεχομένων">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Πίνακας περιεχομένων
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#πριν-ξεκινήσεις" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Πριν ξεκινήσεις
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Πριν ξεκινήσεις">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#θυμησου-η-εγκατάσταση-ενός-λειτουργικού-μπορεί-να-σβήσει-τον-δίσκο-σου-πριν-συνεχίσεις-κράτα-αντίγραφο-από-ότι-σε-νοιάζει-έγγραφα-φωτογραφίες-εργασίες-της-σχολής-σε-εξωτερικό-δίσκο-ή-στο-cloud" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ΘΥΜΗΣΟΥ: Η εγκατάσταση ενός λειτουργικού μπορεί να σβήσει τον δίσκο σου. Πριν συνεχίσεις, κράτα αντίγραφο από ό,τι σε νοιάζει (έγγραφα, φωτογραφίες, εργασίες της σχολής) σε εξωτερικό δίσκο ή στο cloud.
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-κατέβασε-το-iso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Κατέβασε το ISO
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-φτιάξε-το-usb-εκκίνησης" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Φτιάξε το USB εκκίνησης
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Φτιάξε το USB εκκίνησης">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ventoy-προτείνεται-windows-linux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ventoy (προτείνεται, Windows &amp; Linux)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rufus-windows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rufus (Windows)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#balenaetcher-windows-macos-linux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        balenaEtcher (Windows, macOS &amp; Linux)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dd-linux-για-τους-terminal-enjoyers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        dd (Linux, για τους terminal enjoyers)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-ξεκίνα-από-το-usb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Ξεκίνα από το USB
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-δοκίμασέ-το-live-session" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Δοκίμασέ το (Live session)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-εγκατάστησε-το-unios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Εγκατάστησε το UniOS
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Εγκατάστησε το UniOS">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dual-boot-με-windows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dual boot με Windows
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-πρώτη-εκκίνηση" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Πρώτη εκκίνηση
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#θέλεις-πρώτα-να-το-δοκιμάσεις-σε-virtual-machine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Θέλεις πρώτα να το δοκιμάσεις σε virtual machine;
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#κάτι-πήγε-στραβά" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Κάτι πήγε στραβά;
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../generalworkflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Γενική ροή ανάπτυξης
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../addingdocs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Προσθήκη docs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../build.unios-project.eu/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ο build server μας
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unibackpack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UniBackpack
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unidesk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UniDesk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../uninews/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UniNews
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UniOS-landing-page/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Η ιστοσελίδα του UniOS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unios-desktop-settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    unios-desktop-settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unios-update/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    unios-update
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unios-repo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    unios-repo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Πίνακας περιεχομένων">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Πίνακας περιεχομένων
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#πριν-ξεκινήσεις" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Πριν ξεκινήσεις
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Πριν ξεκινήσεις">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#θυμησου-η-εγκατάσταση-ενός-λειτουργικού-μπορεί-να-σβήσει-τον-δίσκο-σου-πριν-συνεχίσεις-κράτα-αντίγραφο-από-ότι-σε-νοιάζει-έγγραφα-φωτογραφίες-εργασίες-της-σχολής-σε-εξωτερικό-δίσκο-ή-στο-cloud" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ΘΥΜΗΣΟΥ: Η εγκατάσταση ενός λειτουργικού μπορεί να σβήσει τον δίσκο σου. Πριν συνεχίσεις, κράτα αντίγραφο από ό,τι σε νοιάζει (έγγραφα, φωτογραφίες, εργασίες της σχολής) σε εξωτερικό δίσκο ή στο cloud.
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-κατέβασε-το-iso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Κατέβασε το ISO
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-φτιάξε-το-usb-εκκίνησης" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Φτιάξε το USB εκκίνησης
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Φτιάξε το USB εκκίνησης">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ventoy-προτείνεται-windows-linux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ventoy (προτείνεται, Windows &amp; Linux)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rufus-windows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rufus (Windows)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#balenaetcher-windows-macos-linux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        balenaEtcher (Windows, macOS &amp; Linux)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dd-linux-για-τους-terminal-enjoyers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        dd (Linux, για τους terminal enjoyers)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-ξεκίνα-από-το-usb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Ξεκίνα από το USB
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-δοκίμασέ-το-live-session" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Δοκίμασέ το (Live session)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-εγκατάστησε-το-unios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Εγκατάστησε το UniOS
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Εγκατάστησε το UniOS">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dual-boot-με-windows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dual boot με Windows
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-πρώτη-εκκίνηση" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Πρώτη εκκίνηση
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#θέλεις-πρώτα-να-το-δοκιμάσεις-σε-virtual-machine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Θέλεις πρώτα να το δοκιμάσεις σε virtual machine;
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#κάτι-πήγε-στραβά" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Κάτι πήγε στραβά;
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<p align="center">
+  <img src="../../img/favicon.ico" alt="Λογότυπο UniOS" width="200">
+</p>
+
+<h1 id="εγκατάσταση-του-unios">Εγκατάσταση του UniOS</h1>
+<p>Εδώ θα δεις βήμα βήμα πώς κατεβάζεις το UniOS, πώς το βάζεις σε ένα USB και πώς το εγκαθιστάς στον υπολογιστή σου. Δεν χρειάζεται να ξέρεις από Linux, αν μπορείς να εγκαταστήσεις ένα παιχνίδι μπορείς να εγκαταστήσεις και το UniOS.</p>
+<h2 id="πριν-ξεκινήσεις">Πριν ξεκινήσεις</h2>
+<p>Σιγουρέψου ότι ο υπολογιστής σου καλύπτει τις ελάχιστες απαιτήσεις:</p>
+<ul>
+<li>Υπολογιστής 64-bit (x86-64), τα Mac με Apple Silicon και τα laptop με ARM <strong>δεν</strong> υποστηρίζονται</li>
+<li>Τουλάχιστον 2 πυρήνες CPU</li>
+<li>Τουλάχιστον 4GB RAM</li>
+<li>Τουλάχιστον 25GB ελεύθερου χώρου</li>
+<li>Ένα USB stick 8GB ή μεγαλύτερο (<strong>ό,τι έχει μέσα θα σβηστεί</strong>, εκτός αν χρησιμοποιήσεις Ventoy, δες παρακάτω)</li>
+<li>Καλό είναι να έχεις σύνδεση στο internet κατά την εγκατάσταση</li>
+</ul>
+<h3 id="θυμησου-η-εγκατάσταση-ενός-λειτουργικού-μπορεί-να-σβήσει-τον-δίσκο-σου-πριν-συνεχίσεις-κράτα-αντίγραφο-από-ότι-σε-νοιάζει-έγγραφα-φωτογραφίες-εργασίες-της-σχολής-σε-εξωτερικό-δίσκο-ή-στο-cloud"><strong>ΘΥΜΗΣΟΥ</strong>: Η εγκατάσταση ενός λειτουργικού μπορεί να σβήσει τον δίσκο σου. Πριν συνεχίσεις, κράτα αντίγραφο από ό,τι σε νοιάζει (έγγραφα, φωτογραφίες, εργασίες της σχολής) σε εξωτερικό δίσκο ή στο cloud.</h3>
+<h2 id="1-κατέβασε-το-iso">1. Κατέβασε το ISO</h2>
+<p>Μπες στον server με τα downloads μας και πάρε το πιο πρόσφατο αρχείο <code>.iso</code> (το όνομα έχει μέσα την ημερομηνία έκδοσης, π.χ. <code>UniOS-2026.09.24-x86_64.iso</code>):</p>
+<p><a href="https://download.unios-project.eu/" target="_blank">download.unios-project.eu</a></p>
+<p>Μπορείς να το κατεβάσεις και από το κουμπί λήψης στην <a href="https://unios-project.eu" target="_blank">ιστοσελίδα</a> μας. Το αρχείο είναι περίπου 4GB, οπότε δώσ' του λίγα λεπτά. Βγάζουμε νέο ISO κάθε μήνα (δες τη <a href="../generalworkflow/">Γενική ροή ανάπτυξης</a>), αλλά και ένα παλιότερο κάνει μια χαρά, το σύστημα ενημερώνεται μετά την εγκατάσταση.</p>
+<h2 id="2-φτιάξε-το-usb-εκκίνησης">2. Φτιάξε το USB εκκίνησης</h2>
+<p>Διάλεξε <strong>ένα</strong> από τα παρακάτω εργαλεία.</p>
+<h3 id="ventoy-προτείνεται-windows-linux">Ventoy (προτείνεται, Windows &amp; Linux)</h3>
+<p>Με το <a href="https://www.ventoy.net" target="_blank">Ventoy</a> χωράς πολλά ISO σε ένα stick και απλώς αντιγράφεις το <code>.iso</code> μέσα, όπως κάθε άλλο αρχείο.</p>
+<ol>
+<li>Κατέβασε το Ventoy και τρέξε το <code>Ventoy2Disk.exe</code> (Windows) ή το <code>VentoyGUI</code> (Linux)</li>
+<li>Διάλεξε το USB σου και πάτα <strong>Install</strong>. Αν το stick έχει ήδη αρχεία που θέλεις να κρατήσεις και είναι σε NTFS, πήγαινε στο <strong>Option → Non-destructive Install</strong></li>
+<li>Αντίγραψε το <code>UniOS-....iso</code> στο stick</li>
+</ol>
+<h3 id="rufus-windows">Rufus (Windows)</h3>
+<ol>
+<li>Κατέβασε το <a href="https://rufus.ie" target="_blank">Rufus</a> και άνοιξέ το</li>
+<li>Διάλεξε το USB σου στο <strong>Device</strong> και το ISO του UniOS στο <strong>Boot selection</strong></li>
+<li>Πάτα <strong>Start</strong> και, αν σε ρωτήσει, διάλεξε <strong>Write in DD Image mode</strong></li>
+</ol>
+<h3 id="balenaetcher-windows-macos-linux">balenaEtcher (Windows, macOS &amp; Linux)</h3>
+<ol>
+<li>Κατέβασε το <a href="https://etcher.balena.io" target="_blank">balenaEtcher</a> και άνοιξέ το</li>
+<li><strong>Flash from file</strong> → διάλεξε το ISO, <strong>Select target</strong> → διάλεξε το USB, και μετά <strong>Flash!</strong></li>
+</ol>
+<h3 id="dd-linux-για-τους-terminal-enjoyers">dd (Linux, για τους terminal enjoyers)</h3>
+<p>Βρες το stick σου με <code>lsblk</code> και έλεγξε δύο φορές το όνομα, το <code>dd</code> θα γράψει με χαρά πάνω στον κεντρικό σου δίσκο αν του το ζητήσεις:</p>
+<pre><code class="language-sh">sudo dd if=UniOS-2026.09.24-x86_64.iso of=/dev/sdX bs=4M status=progress oflag=sync
+</code></pre>
+<h2 id="3-ξεκίνα-από-το-usb">3. Ξεκίνα από το USB</h2>
+<ol>
+<li>Βάλε το stick και κάνε επανεκκίνηση</li>
+<li>Άνοιξε το boot menu πατώντας το σωστό πλήκτρο μόλις ανάψει ο υπολογιστής. Συνήθως είναι ένα από τα <code>F12</code>, <code>F11</code>, <code>F10</code>, <code>F8</code>, <code>Esc</code> ή <code>F2</code>, ανάλογα με τον κατασκευαστή (Dell/Lenovo: <code>F12</code>, HP: <code>F9</code> ή <code>Esc</code>, ASUS: <code>F8</code> ή <code>Esc</code>, Acer: <code>F12</code>)</li>
+<li>Διάλεξε το USB σου (αν το βλέπεις δύο φορές, προτίμησε αυτό που γράφει <strong>UEFI</strong>)</li>
+<li>Αν χρησιμοποίησες Ventoy, διάλεξε το ISO του UniOS από το μενού του και μετά <strong>Boot in normal mode</strong></li>
+</ol>
+<p>Αν ο υπολογιστής δεν ξεκινάει από το stick ή βγάζει μήνυμα "Secure Boot violation", μπες στις ρυθμίσεις BIOS/UEFI (συνήθως με <code>F2</code> ή <code>Del</code> στην εκκίνηση), <strong>απενεργοποίησε το Secure Boot</strong> και ξαναδοκίμασε.</p>
+<h2 id="4-δοκίμασέ-το-live-session">4. Δοκίμασέ το (Live session)</h2>
+<p>Το UniOS θα ξεκινήσει κατευθείαν από το USB σε live session. Συνδέεσαι αυτόματα και δεν έχει αλλάξει ακόμα τίποτα στον υπολογιστή σου. Κάνε μια βόλτα και δες ότι το Wi-Fi, ο ήχος και η οθόνη δουλεύουν σωστά πριν προχωρήσεις.</p>
+<h2 id="5-εγκατάστησε-το-unios">5. Εγκατάστησε το UniOS</h2>
+<p>Άνοιξε το πρόγραμμα εγκατάστασης με διπλό κλικ στο <strong>Install UniOS</strong> στην επιφάνεια εργασίας (μπορεί να ανοίξει και μόνο του όταν ξεκινήσει το live session). Θα σε περάσει από τα εξής:</p>
+<ol>
+<li><strong>Language</strong>: διάλεξε τη γλώσσα του συστήματος</li>
+<li><strong>Location</strong>: διάλεξε περιοχή και ζώνη ώρας (π.χ. <code>Europe/Athens</code>)</li>
+<li><strong>Keyboard</strong>: διάλεξε διάταξη πληκτρολογίου, μπορείς να τη δοκιμάσεις στο πλαίσιο κειμένου</li>
+<li><strong>Partitions</strong>: διάλεξε πού θα εγκατασταθεί το UniOS<ul>
+<li><strong>Erase disk</strong>: το UniOS παίρνει όλο τον δίσκο. Είναι η πιο απλή επιλογή, αλλά <strong>σβήνονται όλα όσα έχει ο δίσκος</strong></li>
+<li><strong>Install alongside</strong>: κρατάει το σύστημα που έχεις τώρα (π.χ. Windows) και διαλέγεις ποιο θα ανοίξει σε κάθε εκκίνηση</li>
+<li><strong>Manual partitioning</strong>: για όσους ξέρουν τι κάνουν</li>
+</ul>
+</li>
+<li><strong>Users</strong>: το όνομά σου, το όνομα χρήστη, το όνομα του υπολογιστή και ο κωδικός. Μην ξεχάσεις τον κωδικό, θα τον χρειάζεσαι για να εγκαθιστάς εφαρμογές και ενημερώσεις</li>
+<li><strong>Summary</strong>: δες τα όλα μία τελευταία φορά και πάτα <strong>Install</strong></li>
+</ol>
+<p>Η εγκατάσταση παίρνει 10 με 30 λεπτά, ανάλογα με τον υπολογιστή. Όταν τελειώσει, τσέκαρε το <strong>Restart now</strong>, πάτα <strong>Done</strong> και <strong>βγάλε το USB</strong> μόλις μαυρίσει η οθόνη.</p>
+<h3 id="dual-boot-με-windows">Dual boot με Windows</h3>
+<p>Αν θα διαλέξεις <strong>Install alongside</strong>, κάνε τα παρακάτω στα Windows <strong>πριν</strong> την εγκατάσταση:</p>
+<ul>
+<li>Απενεργοποίησε το <strong>Fast Startup</strong> (Control Panel → Power Options → Choose what the power buttons do)</li>
+<li>Αν έχεις ενεργό το BitLocker, σημείωσε το recovery key ή κάνε αναστολή του BitLocker, γιατί τα Windows μπορεί να σου ζητήσουν το κλειδί μετά την εγκατάσταση</li>
+<li>Σιγουρέψου ότι υπάρχει αρκετός ελεύθερος χώρος στον δίσκο για το UniOS (τουλάχιστον 25GB)</li>
+</ul>
+<h2 id="6-πρώτη-εκκίνηση">6. Πρώτη εκκίνηση</h2>
+<p>Μετά την επανεκκίνηση, συνδέσου με τον χρήστη που έφτιαξες. Θα σε υποδεχτεί το <strong>UniDesk</strong> και θα σε βοηθήσει να ρυθμίσεις το σύστημα για το πανεπιστήμιο και το τμήμα σου. Από εκεί και πέρα:</p>
+<ul>
+<li>Εγκατάστησε τα προγράμματα που χρειάζονται τα μαθήματά σου με το <a href="../unibackpack/">UniBackpack</a></li>
+<li>Μάθε τα νέα του πανεπιστημίου σου από το <a href="../uninews/">UniNews</a></li>
+<li>Κράτα το σύστημά σου ενημερωμένο με το <a href="../unios-update/">unios-update</a>, θα σε ειδοποιεί από το system tray όταν υπάρχουν ενημερώσεις</li>
+</ul>
+<h2 id="θέλεις-πρώτα-να-το-δοκιμάσεις-σε-virtual-machine">Θέλεις πρώτα να το δοκιμάσεις σε virtual machine;</h2>
+<p>Μπορείς να δοκιμάσεις το UniOS χωρίς να πειράξεις τον υπολογιστή σου, με το <a href="https://www.virtualbox.org" target="_blank">VirtualBox</a>:</p>
+<ol>
+<li>Φτιάξε ένα νέο VM με τύπο <strong>Linux</strong> και έκδοση <strong>Arch Linux (64-bit)</strong></li>
+<li>Δώσ' του τουλάχιστον 4GB RAM, 2 CPU και δίσκο 25GB</li>
+<li>Στο <strong>Settings → System</strong>, τσέκαρε το <strong>Enable EFI</strong></li>
+<li>Στο <strong>Settings → Storage</strong>, βάλε το ISO του UniOS στον οπτικό δίσκο και ξεκίνα το VM</li>
+<li>Μετά την εγκατάσταση, βγάλε το ISO από τον οπτικό δίσκο πριν κάνεις επανεκκίνηση</li>
+</ol>
+<h2 id="κάτι-πήγε-στραβά">Κάτι πήγε στραβά;</h2>
+<p>Μην πανικοβάλλεσαι, έλα να μας μιλήσεις! Θα μας βρεις στο Discord, μπορείς να ανοίξεις issue στο <a href="https://github.com/open-source-uom/unios-iso/issues" target="_blank">GitHub</a> ή να περάσεις από το γραφείο B-102 του Πανεπιστημίου Μακεδονίας κάθε Κυριακή. Όλους τους τρόπους επικοινωνίας θα τους βρεις στη <a href="../generalworkflow/">Γενική ροή ανάπτυξης</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0391\u03bd\u03c4\u03b9\u03b3\u03c1\u03ac\u03c6\u03b7\u03ba\u03b5 \u03c3\u03c4\u03bf \u03c0\u03c1\u03cc\u03c7\u03b5\u03b9\u03c1\u03bf", "clipboard.copy": "\u0391\u03bd\u03c4\u03b9\u03b3\u03c1\u03b1\u03c6\u03ae \u03c3\u03c4\u03bf \u03c0\u03c1\u03cc\u03c7\u03b5\u03b9\u03c1\u03bf", "search.result.more.one": "1 \u03b1\u03ba\u03cc\u03bc\u03b1 \u03c3\u03b5 \u03b1\u03c5\u03c4\u03ae\u03bd \u03c4\u03b7 \u03c3\u03b5\u03bb\u03af\u03b4\u03b1", "search.result.more.other": "# \u03b1\u03ba\u03cc\u03bc\u03b1 \u03c3\u03b5 \u03b1\u03c5\u03c4\u03ae\u03bd \u03c4\u03b7 \u03c3\u03b5\u03bb\u03af\u03b4\u03b1", "search.result.none": "\u03b4\u03b5\u03bd \u03b2\u03c1\u03ae\u03ba\u03b5 \u03ba\u03ac\u03c0\u03bf\u03b9\u03bf \u03ad\u03b3\u03b3\u03c1\u03b1\u03c6\u03bf", "search.result.one": "1 \u03ad\u03b3\u03b3\u03c1\u03b1\u03c6\u03bf \u03c0\u03bf\u03c5 \u03c4\u03b1\u03b9\u03c1\u03b9\u03ac\u03b6\u03b5\u03b9", "search.result.other": "# \u03ad\u03b3\u03b3\u03c1\u03b1\u03c6\u03b1 \u03c0\u03bf\u03c5 \u03c4\u03b1\u03b9\u03c1\u03b9\u03ac\u03b6\u03bf\u03c5\u03bd", "search.result.placeholder": "\u03a0\u03bb\u03b7\u03ba\u03c4\u03c1\u03bf\u03bb\u03bf\u03b3\u03ae\u03c3\u03c4\u03b5 \u03b3\u03b9\u03b1 \u03bd\u03b1 \u03b1\u03c1\u03c7\u03af\u03c3\u03b5\u03b9 \u03b7 \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7", "search.result.term.missing": "\u039b\u03b5\u03af\u03c0\u03b5\u03b9", "select.version": "\u0395\u03c0\u03b9\u03bb\u03bf\u03b3\u03ae \u03ad\u03ba\u03b4\u03bf\u03c3\u03b7\u03c2"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

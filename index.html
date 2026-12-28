@@ -16,10 +16,14 @@
       
       
         
+          <link rel="alternate" href="/" hreflang="en">
+        
+          <link rel="alternate" href="/el/" hreflang="el">
+        
       
       
       <link rel="icon" href="img/favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -49,7 +53,7 @@
       
     
     
-    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -142,9 +146,9 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="purple" data-md-color-accent="purple"  aria-label="Switch to system preference`"  type="radio" name="__palette" id="__palette_2">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="purple" data-md-color-accent="purple"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
     
-      <label class="md-header__button md-icon" title="Switch to system preference`" for="__palette_0" hidden>
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
       </label>
     
@@ -155,6 +159,32 @@
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Select language">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="/el/" hreflang="el" class="md-select__link">
+              Ελληνικά
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
     
     
       
@@ -742,20 +772,23 @@
 <h1 id="welcome-to-the-unios-docs">Welcome to the UniOS docs</h1>
 <h3 id="what-are-we-doing-here">What are we doing here?</h3>
 <p>Our goal is to provide the Greek student community with a Linux distribution that will be tailored to their needs. That's why we made UniOS a free and open source Arch Linux distribution and many apps to go along with it. </p>
-<p>In those docs you will find the technical explanation for our project; we will explain the architecture and the building pipeline of the OS and of the apps that go along with it. If you want something a bit more light-hearted that targets to explain to a non-technical friend or colleague, you can visit our <a href="https://open-source-uom.github.io/UniOS-landing-page/" target="_blank">webpage</a>.</p>
+<p>In those docs you will find the technical explanation for our project; we will explain the architecture and the building pipeline of the OS and of the apps that go along with it. If you want something a bit more light-hearted that targets to explain to a non-technical friend or colleague, you can visit our <a href="https://unios-project.eu" target="_blank">webpage</a>.</p>
 <h3 id="current-list-of-projects">Current list of projects</h3>
 <p>As of now we have developed the following projects:  </p>
 <ul>
-<li><a href="https://github.com/open-source-uom/UniOS" target="_blank">UniOS</a> – The repository that hosts our ISO code</li>
+<li><a href="https://github.com/open-source-uom/unios-iso" target="_blank">unios-iso</a> – The archiso profile that hosts our ISO code</li>
 <li><a href="https://github.com/open-source-uom/UniBackpack" target="_blank">UniBackpack</a> – Our downloader for the software used by the departments of the Greek universities to teach each subject.</li>
 <li><a href="https://github.com/open-source-uom/UniDesk" target="_blank">UniDesk</a> – Our welcomer and helper app that runs on startup to greet the user and make them engage with our community.</li>
 <li><a href="https://github.com/open-source-uom/UniMate" target="_blank">UniMate</a> – Our web app that serves as a bulk downloader for general use Linux apps.</li>
 <li><a href="https://github.com/open-source-uom/UniNews" target="_blank">UniNews</a> – Our app that acts as a news aggregator for university news.</li>
-<li><a href="https://github.com/open-source-uom/unios-update" target="_blank">UniOS Update</a> – An interactive update notifier &amp; applier for UniOS.</li>
-<li><a href="https://github.com/open-source-uom/UniNews" target="_blank">UniNews</a> – Our app that acts as a news aggregator for university news. </li>
 <li><a href="https://github.com/open-source-uom/unios-update" target="_blank">unios-update</a> – An interactive update notifier &amp; applier for UniOS that assists you with important pre / post update tasks (including a systray applet and extensive CLI).</li>
 <li><a href="https://github.com/open-source-uom/unios-calamares" target="_blank">unios-calamares</a> – Our system installer</li>
-<li><a href="https://github.com/open-source-uom/unios-desktop-settings" target="_blank">unios-desktop-settingss</a> – Our scripts to make KDE feel like UniOS</li>
+<li><a href="https://github.com/open-source-uom/unios-desktop-settings" target="_blank">unios-desktop-settings</a> – Our scripts to make KDE feel like UniOS</li>
+<li><a href="https://github.com/open-source-uom/UniOS-keyring" target="_blank">UniOS-keyring</a> – The PGP keyring that pacman uses to verify our packages.</li>
+<li><a href="https://github.com/open-source-uom/unios-applications-meta" target="_blank">unios-applications-meta</a> – A meta package used to ship new apps and urgent fixes between ISO updates.</li>
+<li><a href="https://github.com/open-source-uom/unios-pkgs" target="_blank">unios-pkgs</a> – The pacman repository (<code>unios-repo</code>) that hosts all of our packages.</li>
+<li><a href="https://github.com/open-source-uom/unios-pkgs-nightly" target="_blank">unios-pkgs-nightly</a> – The testing channel of our pacman repository.</li>
+<li><a href="https://github.com/open-source-uom/unios-build-automation-scripts" target="_blank">unios-build-automation-scripts</a> – The scripts that build our packages and the ISO on <code>build.unios-project.eu</code>.</li>
 <li><a href="https://unios-project.eu" target="_blank">Our Webpage</a> – This is our landing page that does a less technical introduction for our ecosystem.  </li>
 <li><a href="https://docs.unios-project.eu" target="_blank">The webpage that you are currently on</a> – This is our documentation page that should be considered part of the workflow if you want to write for us, which we dearly suggest.</li>
 </ul>
@@ -772,7 +805,7 @@ unios-repo unios-update 1.0.0-1
 unios-repo unios-update-debug 1.0.0-1
 </code></pre>
 <h3 id="our-current-repo">Our current repo:</h3>
-<p>Our current repository that runs of github is <a href="https://github.com/open-source-uom/UniOS-docs">unios-repo</a> and you can add it in your current Linux installation following the guide in our <a href="unios-repo/">unios-repo</a> page. </p>
+<p>Our current repository that runs on GitHub is <a href="https://github.com/open-source-uom/unios-pkgs">unios-repo</a> and you can add it in your current Linux installation following the guide in our <a href="unios-repo/">unios-repo</a> page. </p>
 
 
 
@@ -825,7 +858,7 @@ unios-repo unios-update-debug 1.0.0-1
       <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": [], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
