@@ -41,3 +41,29 @@ theme:
         toggle:
           icon: material/brightness-4
           name: Switch to system preference
+
+markdown_extensions:
+  - attr_list
+  - toc:
+      slugify: !!python/name:markdown.extensions.toc.slugify_unicode
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      languages:
+        - locale: en
+          name: English
+          default: true
+          build: true
+        - locale: el
+          name: Ελληνικά
+          build: true
+          nav_translations:
+            Home: Αρχική
+            Installing UniOS: Εγκατάσταση του UniOS
+            General Dev Workflow: Γενική ροή ανάπτυξης
+            Adding docs: Προσθήκη docs
+            Our build server: Ο build server μας
+            UniOS-landing-page: Η ιστοσελίδα του UniOS
