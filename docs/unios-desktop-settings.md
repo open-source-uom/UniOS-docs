@@ -14,6 +14,7 @@ It has no code of its own to build. The config files are kept in `files/`, at th
 2. System-wide defaults in `/etc/xdg` make Breeze Dark the look and feel, color scheme, icon theme and Plasma theme, and Firefox the default browser.
 3. The Plasma Welcome Center is turned off by disabling the kded module that launches it. In case it gets loaded anyway, `plasma-welcomerc` tells it this isn't a first run and not to show the update page.
 4. On a user's first login, the `unios-plasma-setup.sh` autostart script waits for Plasma to start, sets the **UniOS** wallpaper on every desktop, and sets the UniOS logo as the icon of the application launcher on every panel. It doesn't run again after that, so users can change both.
+5. Firefox starts with our shortcuts on the new tab page: [UniOS](https://unios-project.eu), [Docs](https://docs.unios-project.eu), [UniMate](https://unimate.unios-project.eu) and [Discord](https://discord.gg/QA9AxTdppX). They're only a default, so users can edit or remove them.
 
 Everything in steps 2 and 3 is a system-wide default, so it applies to the live session and to every user, new or existing, unless they've changed that setting in their own `~/.config`. Those config files are in the `backup` array as well: if you edit one on a machine, upgrades leave your copy alone and put the new one next to it as `.pacnew`.
 
@@ -72,8 +73,11 @@ unios-desktop-settings/
 │   │   ├── mimeapps.list
 │   │   ├── plasma-welcomerc
 │   │   └── plasmarc
-│   └── usr/lib/unios/
-│       └── unios-plasma-setup.sh
+│   └── usr/lib/
+│       ├── firefox/browser/defaults/preferences/
+│       │   └── unios.js
+│       └── unios/
+│           └── unios-plasma-setup.sh
 ├── resources/
 │   ├── logos/
 │   │   └── unios.png         the UniOS logo
@@ -99,6 +103,7 @@ unios-desktop-settings/
 | `/etc/xdg/kdeglobals` | Breeze Dark look and feel, color scheme and icons, Firefox as the browser |
 | `/etc/xdg/plasmarc` | Breeze Dark Plasma theme |
 | `/etc/xdg/mimeapps.list` | Firefox as the default for web links |
+| `/usr/lib/firefox/browser/defaults/preferences/unios.js` | our shortcuts on the Firefox new tab page |
 | `/etc/xdg/kded5rc` | stops the Welcome Center's kded module from loading |
 | `/etc/xdg/plasma-welcomerc` | tells the Welcome Center there's nothing to show, in case it starts anyway |
 | `/usr/lib/unios/unios-plasma-setup.sh` | the first login setup script |
@@ -117,6 +122,10 @@ BrowserApplication=firefox.desktop
 [Icons]
 Theme=breeze-dark
 ```
+
+### The Firefox shortcuts
+
+`unios.js` sets the default value of `browser.newtabpage.pinned`, the list of pinned shortcuts. To add or change one, edit the `url` and `label` pairs in it. It isn't a Firefox policy, so Firefox doesn't show "managed by your organization". Users who have already pinned or removed shortcuts of their own keep their list.
 
 ### The setup script
 
@@ -146,6 +155,7 @@ Replace `resources/logos/unios.png`. It's installed as `/usr/share/pixmaps/unios
 
 ## Recent Changes
 
+* Our links were added to the Firefox new tab shortcuts in [#14](https://github.com/open-source-uom/unios-desktop-settings/pull/14).
 * The packaging was refactored in [#13](https://github.com/open-source-uom/unios-desktop-settings/pull/13):
     * The config files and the setup script moved out of the `PKGBUILD` into `files/`, and the `PKGBUILD` builds straight from the checkout.
     * Every wallpaper is its own KDE wallpaper package now, with the image named after its resolution, which is how Plasma finds it. Before, they were all in one package with no image Plasma could use, so the patterns could never be picked. They were also scaled down from 8001x4501 to 3840x2160, with the same colours.
