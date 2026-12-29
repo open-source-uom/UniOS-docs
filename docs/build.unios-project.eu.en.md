@@ -28,6 +28,14 @@ To test a branch of package that you are making, well more specifically to test 
 
 ### **REMEMBER**: Once you use the `build.sh` you are actually uploading directly to production (`unios-repo`) and your changes will be directly available to our users, so please make sure that you tested your package and utilize the `test.sh` alongside with repo-specific testing procedures. 
 
+### Rebuilding unios-calamares
+Our installer is compiled against libraries from Arch (`kpmcore`, `boost`, Qt). When Arch updates one of them to an incompatible version, the installer doesn't open until we rebuild it, even if we changed nothing in it. The [Check unios-repo package](https://github.com/open-source-uom/unios-calamares/actions/workflows/repo-check.yml) workflow checks for that every Monday. If it fails:
+
+1. Bump `pkgrel` in the `PKGBUILD` of `unios-calamares` and merge it.
+2. Run `sudo pacman -Syu` on the server, otherwise the package is built against the old libraries again.
+3. Build the package from the `calamares` branch, `unios-calamares` has no `main`. `build.sh` only pulls `main`, so run `git pull origin calamares` in `~/unios-calamares` before it.
+4. Run the workflow again to see that it passes.
+
 ## isobuilder 
 The `isobuilder` account builds the UniOS ISO from the [unios-iso](https://github.com/open-source-uom/unios-iso) repo, which is an `archiso` profile (the `archlive/` folder). The scripts for it live in `unios-build-automation-scripts/src/isobuilder/`:
 
@@ -36,3 +44,5 @@ The `isobuilder` account builds the UniOS ISO from the [unios-iso](https://githu
 - `create-test-iso.sh` does the same build but does not upload the ISO, so you can test your changes before they are released. The ISO ends up in `/home/isobuilder/unios-iso/out/`.
 
 The ISO pulls our own packages from `unios-repo`, so if you changed a package make sure it was built with `build.sh` before you build an ISO.
+
+Before every ISO, open the [Check unios-repo package](https://github.com/open-source-uom/unios-calamares/actions/workflows/repo-check.yml) workflow and press **Run workflow**. If it fails, the installer won't open on the new ISO, see [Rebuilding unios-calamares](#rebuilding-unios-calamares).

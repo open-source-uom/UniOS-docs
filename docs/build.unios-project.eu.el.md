@@ -28,6 +28,14 @@
 
 ### **ΘΥΜΗΣΟΥ**: Όταν τρέχεις το `build.sh` ανεβάζεις κατευθείαν σε production (`unios-repo`) και οι αλλαγές σου φτάνουν αμέσως στους χρήστες μας. Σιγουρέψου ότι δοκίμασες το πακέτο σου, με το `test.sh` και με τις διαδικασίες ελέγχου που έχει το κάθε repo.
 
+### Rebuild του unios-calamares { #rebuilding-unios-calamares }
+Το πρόγραμμα εγκατάστασης χτίζεται πάνω σε βιβλιοθήκες του Arch (`kpmcore`, `boost`, Qt). Όταν το Arch περάσει κάποια από αυτές σε μη συμβατή έκδοση, το πρόγραμμα εγκατάστασης δεν ανοίγει μέχρι να το ξαναχτίσουμε, ακόμα κι αν δεν αλλάξαμε τίποτα σε αυτό. Το workflow [Check unios-repo package](https://github.com/open-source-uom/unios-calamares/actions/workflows/repo-check.yml) το ελέγχει κάθε Δευτέρα. Αν αποτύχει:
+
+1. Ανέβασε το `pkgrel` στο `PKGBUILD` του `unios-calamares` και κάνε merge.
+2. Τρέξε `sudo pacman -Syu` στον server, αλλιώς το πακέτο θα χτιστεί πάλι με τις παλιές βιβλιοθήκες.
+3. Χτίσε το πακέτο από το branch `calamares`, το `unios-calamares` δεν έχει `main`. Το `build.sh` κάνει pull μόνο από το `main`, οπότε πριν από αυτό τρέξε `git pull origin calamares` στο `~/unios-calamares`.
+4. Ξανατρέξε το workflow για να δεις ότι περνάει.
+
 ## isobuilder
 Ο λογαριασμός `isobuilder` χτίζει το ISO του UniOS από το repo [unios-iso](https://github.com/open-source-uom/unios-iso), που είναι ένα προφίλ του `archiso` (ο φάκελος `archlive/`). Τα scripts του βρίσκονται στο `unios-build-automation-scripts/src/isobuilder/`:
 
@@ -36,3 +44,5 @@
 - Το `create-test-iso.sh` κάνει το ίδιο build χωρίς να ανεβάζει το ISO, για να δοκιμάζεις τις αλλαγές σου πριν βγουν. Το ISO καταλήγει στο `/home/isobuilder/unios-iso/out/`.
 
 Το ISO παίρνει τα δικά μας πακέτα από το `unios-repo`, οπότε αν άλλαξες κάποιο πακέτο φρόντισε να έχει χτιστεί με το `build.sh` πριν χτίσεις ISO.
+
+Πριν από κάθε ISO, άνοιξε το workflow [Check unios-repo package](https://github.com/open-source-uom/unios-calamares/actions/workflows/repo-check.yml) και πάτα **Run workflow**. Αν αποτύχει, το πρόγραμμα εγκατάστασης δεν θα ανοίγει στο νέο ISO, δες το [Rebuild του unios-calamares](#rebuilding-unios-calamares).

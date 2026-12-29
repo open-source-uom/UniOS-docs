@@ -12,6 +12,13 @@ SigLevel = Optional TrustAll
 Server = https://packages.unios-project.eu/packages/$arch
 ```
 
+Our packages are signed with a key that pacman doesn't know yet, so add it:
+
+```bash
+curl -LO https://raw.githubusercontent.com/open-source-uom/UniOS-keyring/main/build-unios.gpg
+sudo pacman-key --add build-unios.gpg
+```
+
 Then update your system and install the packages you want, for example:
 
 ```bash
