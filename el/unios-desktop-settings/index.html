@@ -648,6 +648,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#οι-συντομεύσεις-του-firefox" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Οι συντομεύσεις του Firefox
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#το-script-ρύθμισης" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -869,6 +880,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#οι-συντομεύσεις-του-firefox" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Οι συντομεύσεις του Firefox
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#το-script-ρύθμισης" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -958,6 +980,7 @@
 <li>Οι προεπιλογές για όλο το σύστημα στο <code>/etc/xdg</code> ορίζουν το Breeze Dark ως εμφάνιση, χρωματικό σχήμα, θέμα εικονιδίων και θέμα Plasma, και τον Firefox ως προεπιλεγμένο browser.</li>
 <li>Το Plasma Welcome Center κλείνει με απενεργοποίηση του kded module που το ανοίγει. Αν παρ' όλα αυτά φορτωθεί, το <code>plasma-welcomerc</code> του λέει ότι δεν είναι η πρώτη εκτέλεση και ότι δεν πρέπει να δείξει τη σελίδα ενημέρωσης.</li>
 <li>Στην πρώτη σύνδεση ενός χρήστη, το autostart script <code>unios-plasma-setup.sh</code> περιμένει να ξεκινήσει το Plasma, βάζει το wallpaper <strong>UniOS</strong> σε κάθε επιφάνεια εργασίας και το λογότυπο του UniOS ως εικονίδιο του μενού εφαρμογών σε κάθε panel. Μετά δεν ξανατρέχει, οπότε ο χρήστης μπορεί να τα αλλάξει και τα δύο.</li>
+<li>Ο Firefox ξεκινάει με τις δικές μας συντομεύσεις στη σελίδα νέας καρτέλας: <a href="https://unios-project.eu">UniOS</a>, <a href="https://docs.unios-project.eu">Docs</a>, <a href="https://unimate.unios-project.eu">UniMate</a> και <a href="https://discord.gg/QA9AxTdppX">Discord</a>. Είναι απλά προεπιλογή, οπότε ο χρήστης μπορεί να τις αλλάξει ή να τις αφαιρέσει.</li>
 </ol>
 <p>Όλα όσα γίνονται στα βήματα 2 και 3 είναι προεπιλογές για όλο το σύστημα, οπότε ισχύουν στο live session και για κάθε χρήστη, νέο ή παλιό, εκτός αν έχει αλλάξει ο ίδιος τη ρύθμιση στο <code>~/.config</code> του. Αυτά τα αρχεία είναι και στο array <code>backup</code>: αν επεξεργαστείς κάποιο, οι αναβαθμίσεις δεν πειράζουν το δικό σου και βάζουν το νέο δίπλα του ως <code>.pacnew</code>.</p>
 <h2 id="εγκατάσταση">Εγκατάσταση</h2>
@@ -994,8 +1017,11 @@ tar -tf unios-desktop-settings-*.pkg.tar.zst
 │   │   ├── mimeapps.list
 │   │   ├── plasma-welcomerc
 │   │   └── plasmarc
-│   └── usr/lib/unios/
-│       └── unios-plasma-setup.sh
+│   └── usr/lib/
+│       ├── firefox/browser/defaults/preferences/
+│       │   └── unios.js
+│       └── unios/
+│           └── unios-plasma-setup.sh
 ├── resources/
 │   ├── logos/
 │   │   └── unios.png         το λογότυπο του UniOS
@@ -1050,6 +1076,10 @@ tar -tf unios-desktop-settings-*.pkg.tar.zst
 <td>ο Firefox ως προεπιλογή για συνδέσμους web</td>
 </tr>
 <tr>
+<td><code>/usr/lib/firefox/browser/defaults/preferences/unios.js</code></td>
+<td>οι συντομεύσεις μας στη σελίδα νέας καρτέλας του Firefox</td>
+</tr>
+<tr>
 <td><code>/etc/xdg/kded5rc</code></td>
 <td>εμποδίζει τη φόρτωση του kded module του Welcome Center</td>
 </tr>
@@ -1078,6 +1108,8 @@ BrowserApplication=firefox.desktop
 [Icons]
 Theme=breeze-dark
 </code></pre>
+<h3 id="οι-συντομεύσεις-του-firefox">Οι συντομεύσεις του Firefox</h3>
+<p>Το <code>unios.js</code> ορίζει την προεπιλεγμένη τιμή του <code>browser.newtabpage.pinned</code>, δηλαδή τη λίστα με τις καρφιτσωμένες συντομεύσεις. Για να προσθέσεις ή να αλλάξεις κάποια, επεξεργάσου τα ζευγάρια <code>url</code> και <code>label</code>. Δεν είναι policy του Firefox, οπότε δεν εμφανίζεται το "managed by your organization". Όσοι έχουν ήδη καρφιτσώσει ή αφαιρέσει συντομεύσεις κρατάνε τη δική τους λίστα.</p>
 <h3 id="το-script-ρύθμισης">Το script ρύθμισης</h3>
 <p>Το <code>unios-plasma-setup.sh</code> μιλάει με το <code>plasmashell</code> μέσω του <code>qdbus6</code> (ή του <code>qdbus</code>, αν υπάρχει μόνο αυτό). Προσπαθεί για έως 15 δευτερόλεπτα μέχρι να απαντήσει το Plasma και μετά τρέχει ένα Plasma script που:</p>
 <ul>
@@ -1099,6 +1131,7 @@ Theme=breeze-dark
 <p>Αντικατάστησε το <code>resources/logos/unios.png</code>. Εγκαθίσταται ως <code>/usr/share/pixmaps/unios.png</code>, που το script ρύθμισης βάζει στο μενού εφαρμογών, και ως εικονίδιο <code>unios</code> και <code>distributor-logo</code>.</p>
 <h2 id="πρόσφατες-αλλαγές">Πρόσφατες αλλαγές</h2>
 <ul>
+<li>Οι σύνδεσμοί μας προστέθηκαν στις συντομεύσεις νέας καρτέλας του Firefox στο <a href="https://github.com/open-source-uom/unios-desktop-settings/pull/14">#14</a>.</li>
 <li>Έγινε refactor στο πακετάρισμα στο <a href="https://github.com/open-source-uom/unios-desktop-settings/pull/13">#13</a>:<ul>
 <li>Τα αρχεία ρυθμίσεων και το script ρύθμισης βγήκαν από το <code>PKGBUILD</code> και μπήκαν στο <code>files/</code>, και το <code>PKGBUILD</code> χτίζει κατευθείαν από το checkout.</li>
 <li>Κάθε wallpaper είναι πλέον ξεχωριστό πακέτο wallpaper του KDE, με όνομα εικόνας την ανάλυσή της, γιατί έτσι τη βρίσκει το Plasma. Πριν ήταν όλα σε ένα πακέτο χωρίς εικόνα που να μπορεί να χρησιμοποιήσει το Plasma, οπότε δεν μπορούσες να διαλέξεις τα patterns. Επίσης μίκρυναν από 8001x4501 σε 3840x2160, με τα ίδια χρώματα.</li>

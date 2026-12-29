@@ -484,6 +484,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#rebuilding-unios-calamares" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rebuilding unios-calamares
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -768,6 +779,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#rebuilding-unios-calamares" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rebuilding unios-calamares
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -828,6 +850,14 @@
 <p>To update a package in <code>unios-repo</code> with recent changes you will utilize <code>unios-build-automation-scripts/src/pkgbuilder/build.sh</code> you will append the name of the package that you want to update and the process will go through mostly automatically, the only thing that you will need is the passphrase for the signing key that will be given to you upon issuing access to the server.</p>
 <p>To test a branch of package that you are making, well more specifically to test the binary <code>.pkg.tar.zst</code> you will use <code>unios-build-automation-scripts/src/pkgbuilder/test.sh</code> instead. You append the name of the package and then the branch that you want to build (<code>test.sh &lt;package-name&gt; &lt;branch-name&gt;</code>). The script checks out that branch and builds the package with <code>makepkg</code>, but it does <strong>not</strong> upload anything to <code>unios-repo</code>, so you can safely install and test the result.</p>
 <h3 id="remember-once-you-use-the-buildsh-you-are-actually-uploading-directly-to-production-unios-repo-and-your-changes-will-be-directly-available-to-our-users-so-please-make-sure-that-you-tested-your-package-and-utilize-the-testsh-alongside-with-repo-specific-testing-procedures"><strong>REMEMBER</strong>: Once you use the <code>build.sh</code> you are actually uploading directly to production (<code>unios-repo</code>) and your changes will be directly available to our users, so please make sure that you tested your package and utilize the <code>test.sh</code> alongside with repo-specific testing procedures.</h3>
+<h3 id="rebuilding-unios-calamares">Rebuilding unios-calamares</h3>
+<p>Our installer is compiled against libraries from Arch (<code>kpmcore</code>, <code>boost</code>, Qt). When Arch updates one of them to an incompatible version, the installer doesn't open until we rebuild it, even if we changed nothing in it. The <a href="https://github.com/open-source-uom/unios-calamares/actions/workflows/repo-check.yml">Check unios-repo package</a> workflow checks for that every Monday. If it fails:</p>
+<ol>
+<li>Bump <code>pkgrel</code> in the <code>PKGBUILD</code> of <code>unios-calamares</code> and merge it.</li>
+<li>Run <code>sudo pacman -Syu</code> on the server, otherwise the package is built against the old libraries again.</li>
+<li>Build the package from the <code>calamares</code> branch, <code>unios-calamares</code> has no <code>main</code>. <code>build.sh</code> only pulls <code>main</code>, so run <code>git pull origin calamares</code> in <code>~/unios-calamares</code> before it.</li>
+<li>Run the workflow again to see that it passes.</li>
+</ol>
 <h2 id="isobuilder">isobuilder</h2>
 <p>The <code>isobuilder</code> account builds the UniOS ISO from the <a href="https://github.com/open-source-uom/unios-iso">unios-iso</a> repo, which is an <code>archiso</code> profile (the <code>archlive/</code> folder). The scripts for it live in <code>unios-build-automation-scripts/src/isobuilder/</code>:</p>
 <ul>
@@ -839,6 +869,7 @@
 </li>
 </ul>
 <p>The ISO pulls our own packages from <code>unios-repo</code>, so if you changed a package make sure it was built with <code>build.sh</code> before you build an ISO.</p>
+<p>Before every ISO, open the <a href="https://github.com/open-source-uom/unios-calamares/actions/workflows/repo-check.yml">Check unios-repo package</a> workflow and press <strong>Run workflow</strong>. If it fails, the installer won't open on the new ISO, see <a href="#rebuilding-unios-calamares">Rebuilding unios-calamares</a>.</p>
 
 
 

@@ -648,6 +648,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#the-firefox-shortcuts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Firefox shortcuts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#the-setup-script" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -869,6 +880,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#the-firefox-shortcuts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Firefox shortcuts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#the-setup-script" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -958,6 +980,7 @@
 <li>System-wide defaults in <code>/etc/xdg</code> make Breeze Dark the look and feel, color scheme, icon theme and Plasma theme, and Firefox the default browser.</li>
 <li>The Plasma Welcome Center is turned off by disabling the kded module that launches it. In case it gets loaded anyway, <code>plasma-welcomerc</code> tells it this isn't a first run and not to show the update page.</li>
 <li>On a user's first login, the <code>unios-plasma-setup.sh</code> autostart script waits for Plasma to start, sets the <strong>UniOS</strong> wallpaper on every desktop, and sets the UniOS logo as the icon of the application launcher on every panel. It doesn't run again after that, so users can change both.</li>
+<li>Firefox starts with our shortcuts on the new tab page: <a href="https://unios-project.eu">UniOS</a>, <a href="https://docs.unios-project.eu">Docs</a>, <a href="https://unimate.unios-project.eu">UniMate</a> and <a href="https://discord.gg/QA9AxTdppX">Discord</a>. They're only a default, so users can edit or remove them.</li>
 </ol>
 <p>Everything in steps 2 and 3 is a system-wide default, so it applies to the live session and to every user, new or existing, unless they've changed that setting in their own <code>~/.config</code>. Those config files are in the <code>backup</code> array as well: if you edit one on a machine, upgrades leave your copy alone and put the new one next to it as <code>.pacnew</code>.</p>
 <h2 id="installation">Installation</h2>
@@ -994,8 +1017,11 @@ tar -tf unios-desktop-settings-*.pkg.tar.zst
 │   │   ├── mimeapps.list
 │   │   ├── plasma-welcomerc
 │   │   └── plasmarc
-│   └── usr/lib/unios/
-│       └── unios-plasma-setup.sh
+│   └── usr/lib/
+│       ├── firefox/browser/defaults/preferences/
+│       │   └── unios.js
+│       └── unios/
+│           └── unios-plasma-setup.sh
 ├── resources/
 │   ├── logos/
 │   │   └── unios.png         the UniOS logo
@@ -1050,6 +1076,10 @@ tar -tf unios-desktop-settings-*.pkg.tar.zst
 <td>Firefox as the default for web links</td>
 </tr>
 <tr>
+<td><code>/usr/lib/firefox/browser/defaults/preferences/unios.js</code></td>
+<td>our shortcuts on the Firefox new tab page</td>
+</tr>
+<tr>
 <td><code>/etc/xdg/kded5rc</code></td>
 <td>stops the Welcome Center's kded module from loading</td>
 </tr>
@@ -1078,6 +1108,8 @@ BrowserApplication=firefox.desktop
 [Icons]
 Theme=breeze-dark
 </code></pre>
+<h3 id="the-firefox-shortcuts">The Firefox shortcuts</h3>
+<p><code>unios.js</code> sets the default value of <code>browser.newtabpage.pinned</code>, the list of pinned shortcuts. To add or change one, edit the <code>url</code> and <code>label</code> pairs in it. It isn't a Firefox policy, so Firefox doesn't show "managed by your organization". Users who have already pinned or removed shortcuts of their own keep their list.</p>
 <h3 id="the-setup-script">The setup script</h3>
 <p><code>unios-plasma-setup.sh</code> uses <code>qdbus6</code> (or <code>qdbus</code>, if that's what's available) to talk to <code>plasmashell</code>. It tries for up to 15 seconds until Plasma answers, then runs a Plasma script that:</p>
 <ul>
@@ -1099,6 +1131,7 @@ Theme=breeze-dark
 <p>Replace <code>resources/logos/unios.png</code>. It's installed as <code>/usr/share/pixmaps/unios.png</code>, which the setup script puts on the launcher, and as the <code>unios</code> and <code>distributor-logo</code> icons.</p>
 <h2 id="recent-changes">Recent Changes</h2>
 <ul>
+<li>Our links were added to the Firefox new tab shortcuts in <a href="https://github.com/open-source-uom/unios-desktop-settings/pull/14">#14</a>.</li>
 <li>The packaging was refactored in <a href="https://github.com/open-source-uom/unios-desktop-settings/pull/13">#13</a>:<ul>
 <li>The config files and the setup script moved out of the <code>PKGBUILD</code> into <code>files/</code>, and the <code>PKGBUILD</code> builds straight from the checkout.</li>
 <li>Every wallpaper is its own KDE wallpaper package now, with the image named after its resolution, which is how Plasma finds it. Before, they were all in one package with no image Plasma could use, so the patterns could never be picked. They were also scaled down from 8001x4501 to 3840x2160, with the same colours.</li>
