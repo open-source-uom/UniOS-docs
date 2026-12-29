@@ -12,6 +12,13 @@ SigLevel = Optional TrustAll
 Server = https://packages.unios-project.eu/packages/$arch
 ```
 
+Τα πακέτα μας είναι υπογεγραμμένα με ένα κλειδί που το pacman δεν ξέρει ακόμα, οπότε πρόσθεσέ το:
+
+```bash
+curl -LO https://raw.githubusercontent.com/open-source-uom/UniOS-keyring/main/build-unios.gpg
+sudo pacman-key --add build-unios.gpg
+```
+
 Μετά ενημέρωσε το σύστημά σου και εγκατάστησε όποια πακέτα θέλεις, για παράδειγμα:
 
 ```bash
